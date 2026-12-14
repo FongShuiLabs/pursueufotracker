@@ -1,0 +1,104 @@
+{
+  "id": "cia-uap-d028-assessment-of-national-security-issues-relating-to-flying-saucers-1",
+  "title": "CIA-UAP-D028, Assessment of National Security Issues Relating to “Flying Saucers,” 1952",
+  "category": "intel",
+  "agency": "CIA",
+  "type": "pdf",
+  "date_event": "10/13/1952",
+  "date_released": "2026-11-20",
+  "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/CIA-UAP-D028-Assessment_of_National_Security_Issues_Relating_to_Flying_Saucers-1952.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/cia-uap-d028-assessment-of-national-security-issues-relating-to-flying-saucers-1.pdf",
+  "size_bytes": 1342134,
+  "sha256": "f17fd0343afa76340d11906f7bcfa92aa05a0bfb06b8da05ad4dee951be4c817",
+  "redacted": false,
+  "summary": "This 13 October 1952 memorandum from S. Q. Reber, Assistant Director for Intelligence Coordination, to the Deputy Director (Intelligence) assesses “flying saucers” as a potential national security concern. It notes that the U.S. Air Force had investigated approximately 1,500 reported sightings through the Air Technical Intelligence Center and had explained all but approximately 20 percent of them.\nThe memorandum states that the Office of Scientific Intelligence had not concluded that the reported objects were created or controlled by the Soviet Union. It identifies priority intelligence questions concerning Soviet knowledge of the phenomena, potential Soviet ability to exploit them against U.S. security interests, and possible effects on the U.S. warning system. It also concludes that the Department of Defense held primary responsibility for initiating fundamental scientific research to develop a comprehensive understanding of the phenomena and improve rapid identification.\nThe memorandum recommends that the Director of Central Intelligence communicate with Secretary of Defense Robert A. Lovett to formalize areas of responsibility as they pertain to unidentified flying objects. It further concludes that available information did not yet provide a basis for psychological-warfare planners to consider employing the phenomena and that a National Intelligence Estimate should precede any development of a public policy intended to reduce or restrain public concern.",
+  "score": {
+    "value": 58,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "federal_agent",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "federal_agent",
+        "value": 90,
+        "weight": 0.2,
+        "contribution": 18.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/cia-uap-d028-assessment-of-national-security-issues-relating-to-flying-saucers-1.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/cia-uap-d028-assessment-of-national-security-issues-relating-to-flying-saucers-1.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Washington, D.C."
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/thumbs-112026-release-08/CIA-UAP-D028-Assessment_of_National_Security_Issues_Relating_to_Flying_Saucers-1952.jpg",
+  "csv_raw_title": "CIA-UAP-D028, Assessment of National Security Issues Relating to “Flying Saucers,” 1952",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/cia-uap-d028-assessment-of-national-security-issues-relating-to-flying-saucers-1.pdf",
+  "audience": {
+    "tldr": "Federal record documenting a UAP encounter (10/13/1952) over Washington, D.C..",
+    "what_we_know": [
+      "Document originates from CIA.",
+      "Encounter dated 10/13/1952.",
+      "Reported location: Washington, D.C.."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 58/100. Top drivers: witness credibility (federal_agent), corroboration (single_witness_instrument).",
+    "keywords": [
+      "saucers",
+      "flying",
+      "intelligence",
+      "page",
+      "approved",
+      "release",
+      "secret",
+      "director"
+    ]
+  }
+}

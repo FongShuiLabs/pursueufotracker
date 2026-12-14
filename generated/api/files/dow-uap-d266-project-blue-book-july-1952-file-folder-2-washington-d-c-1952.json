@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d266-project-blue-book-july-1952-file-folder-2-washington-d-c-1952",
+  "title": "DOW-UAP-D266, Project Blue Book July 1952 File, Folder 2, Washington, D.C., 1952",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "7/1/1952",
+  "date_released": "2026-12-11",
+  "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D266- Project_Blue_Book_July_1952_File_Folder_2_Washington_DC-1952.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d266-project-blue-book-july-1952-file-folder-2-washington-d-c-1952.pdf",
+  "size_bytes": 36815989,
+  "sha256": "9bcc0e7ce16424969228bd5b03ef545829e03bcc5406d028418bdfc675bc55dc",
+  "redacted": false,
+  "summary": "This folder compiles materials concerning Project Blue Book activities during July 1952, including military message traffic, memoranda for record, internal correspondence, routing documents, observer reports and questionnaires, airline and flight information, meteorological data, maps and charts, press inquiries, and newspaper clippings. The materials document the collection, coordination, review, and evaluation of reports received from military, civilian, aviation, and media sources in and around the Washington, D.C. area. This file is folder two of two. The first folder is contained in this collection under the title “DOW-UAP-D265.”\nThis file contains material associated with Project Blue Book, the 1952–1969 U.S. Air Force program to collect, investigate, and evaluate reports of unidentified flying objects (UFOs). Project Blue Book case materials may include initial reports, correspondence, memoranda, interviews, investigative findings, analytical notes, or administrative records concerning UFO-related incidents.\nAll descriptive and estimative language contained in this report reflects the reporter’s subjective interpretation at the time of the event. Such characterizations should not be interpreted as a conclusive indication of the presence or absence of any intrinsic object features or performance characteristics.",
+  "score": {
+    "value": 56,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d266-project-blue-book-july-1952-file-folder-2-washington-d-c-1952.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d266-project-blue-book-july-1952-file-folder-2-washington-d-c-1952.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Washington, D.C."
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/121126/release-09/thumbnails/DOW-UAP-D266-%20Project_Blue_Book_July_1952_File_Folder_2_Washington_DC-1952.jpg",
+  "csv_raw_title": "DOW-UAP-D266, Project Blue Book July 1952 File, Folder 2, Washington, D.C., 1952",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d266-project-blue-book-july-1952-file-folder-2-washington-d-c-1952.pdf",
+  "audience": {
+    "tldr": "Department of Defense record from a military encounter report documenting a UAP encounter (7/1/1952) over Washington, D.C..",
+    "what_we_know": [
+      "Document originates from DoD.",
+      "Encounter dated 7/1/1952.",
+      "Reported location: Washington, D.C.."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 56/100. Top drivers: witness credibility (military_personnel), corroboration (single_witness_instrument).",
+    "keywords": [
+      "object",
+      "circle",
+      "page",
+      "time",
+      "certain",
+      "when",
+      "know",
+      "following"
+    ]
+  }
+}

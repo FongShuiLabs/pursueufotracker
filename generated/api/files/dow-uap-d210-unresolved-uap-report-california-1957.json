@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d210-unresolved-uap-report-california-1957",
+  "title": "DOW-UAP-D210, Unresolved UAP Report, California, 1957",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "12/1/1957",
+  "date_released": "2026-11-20",
+  "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D210_Unresolved_UAP_Report_California-1957.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d210-unresolved-uap-report-california-1957.pdf",
+  "size_bytes": 2516951,
+  "sha256": "e33a87a63b61b72cc688233a736cb482734ff1766e04774d83723aa9a4bf1234",
+  "redacted": false,
+  "summary": "This file contains a U.S. Air Force Project 10073 Record Card and associated material documenting six visual reports of unidentified flying objects from locations across Southern California. The reports occurred between 0306Z and 0310Z on 1 December 1957 (7:06 p.m. to 7:10 p.m. Pacific Standard Time on 30 November local time) and included locations near San Clemente Island, Borrego Springs, Blythe, Oxnard, Ventura, and San Bernardino.\nCivilian and military observers described a bright object moving generally northeastward. Accounts variously characterized the object as a falling star, bright light, or ball, with some reporting a bluish-white or reddish color, flame, or a trailing tail. Individual observation durations ranged from several seconds to approximately 30 seconds.\nThe record card states that the Air Force evaluated the object to be astronomical in nature, attributing the incident to a meteor. Associated messages state that Air Defense Command personnel and Mount Wilson Observatory also assessed reported objects as meteors.",
+  "score": {
+    "value": 56,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d210-unresolved-uap-report-california-1957.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d210-unresolved-uap-report-california-1957.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "California"
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/thumbs-112026-release-08/DOW-UAP-D210_Unresolved_UAP_Report_California-1957.jpg",
+  "csv_raw_title": "DOW-UAP-D210, Unresolved UAP Report, California, 1957",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d210-unresolved-uap-report-california-1957.pdf",
+  "audience": {
+    "tldr": "Department of Defense record from a military encounter report documenting a UAP encounter (12/1/1957) over California.",
+    "what_we_know": [
+      "Document originates from DoD.",
+      "Encounter dated 12/1/1957.",
+      "Reported location: California."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 56/100. Top drivers: witness credibility (military_personnel), corroboration (single_witness_instrument).",
+    "keywords": [
+      "none",
+      "page",
+      "rjwpjb",
+      "comdr",
+      "unknown",
+      "object",
+      "rjeddn",
+      "rjephq"
+    ]
+  }
+}

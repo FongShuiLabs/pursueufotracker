@@ -20,6 +20,7 @@ import json
 import io
 import re
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 from curl_cffi import requests
@@ -52,6 +53,10 @@ AGENCY_MAP = {
     "Executive Office of the President": "EOP",
     # Drop 06 (2026-09-18) introduced this label; war.gov files it as LLE-UAP-*.
     "Local Law Enforcement": "LLE",
+    # Release 09 (2026-12-11) introduced both: FAA-UAP-D001..D012 (SkyWatch incident
+    # reports) and NARA-UAP-D001..D002 (George W. Bush Presidential Library records).
+    "Federal Aviation Administration": "FAA",
+    "National Archives and Records Administration": "NARA",
 }
 
 TYPE_MAP = {
@@ -68,7 +73,7 @@ TYPE_MAP = {
 # Agencies that share the "intel" category (intelligence-community + DOE
 # nuclear-program records, distinct from military mission reports). New in
 # Release 02 - 5 files in this category for the May 22 disclosure.
-INTEL_AGENCIES = {"CIA", "ODNI", "DOE", "ICA", "USG", "EOP", "LLE"}
+INTEL_AGENCIES = {"CIA", "ODNI", "DOE", "ICA", "USG", "EOP", "LLE", "FAA", "NARA"}
 
 # Hard Rule #1: a published file page never changes URL. The id is a slug of the
 # title, so when war.gov retitles a row that is already live the id would move
@@ -86,7 +91,31 @@ PINNED_IDS = {
 INCIDENT_DATE_CORRECTIONS = {
     # 2026-10-26 reformat turned 5/24/62 into 5/24/2962; the row's title says May 24, 1962.
     ("NASA-UAP-D013", "5/24/2962"): "5/24/1962",
+    # Releases 08/09: a bare year typed into a spreadsheet date cell is read as a day
+    # serial and shown as a 1905 date (serial 1957 = 5/10/1905, 2020 = 7/12/1905,
+    # 2023 = 7/15/1905, 2026 = 7/18/1905). Each row's own title gives the year.
+    ("DOW-UAP-D165", "7/15/05"): "2023",
+    ("DOW-UAP-D201", "5/10/05"): "1957",
+    ("DOW-UAP-D276", "7/18/05"): "2026",
+    ("DOW-UAP-PR166", "7/12/05"): "2020",
+    ("DOW-UAP-PR168", "7/18/05"): "2026",
+    ("DOW-UAP-PR169", "7/15/05"): "2023",
+    # Release 08: 12/10/26 is a date in the year of release; the title says December 2010.
+    ("DOW-UAP-D186", "12/10/26"): "December, 2010",
 }
+
+
+def _expand_two_digit_year(d: str) -> str:
+    """war.gov's CSV went back to two-digit years on 2026-12-11 ("1/18/57"), after
+    using four digits since 2026-10-26. Expand m/d/yy to m/d/yyyy so file pages keep
+    the dates they already show. No incident can be in the future, so a yy above the
+    current year's two digits is 19yy and anything else is 20yy."""
+    m = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(\d{2})", d)
+    if not m:
+        return d
+    mm, dd, yy = m.groups()
+    century = 1900 if int(yy) > datetime.now(timezone.utc).year % 100 else 2000
+    return f"{mm}/{dd}/{century + int(yy)}"
 
 
 def _slugify(s: str) -> str:
@@ -233,6 +262,7 @@ def run() -> None:
         agency_raw = col("Agency")
         incident_date = col("Incident Date")
         incident_date = INCIDENT_DATE_CORRECTIONS.get((title.split(",")[0].strip(), incident_date), incident_date)
+        incident_date = _expand_two_digit_year(incident_date.strip())
         incident_location = col("Incident Location")
         pdf_link = col("PDF | Image Link", "PDF/Image Link", "PDF Link")
         modal_image = col("Modal Image")

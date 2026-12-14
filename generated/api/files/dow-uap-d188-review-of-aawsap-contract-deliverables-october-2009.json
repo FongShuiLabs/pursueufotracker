@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d188-review-of-aawsap-contract-deliverables-october-2009",
+  "title": "DOW-UAP-D188, Review of AAWSAP Contract Deliverables October 2009",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "10/30/2009",
+  "date_released": "2026-11-20",
+  "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D188-Review_of_AAWSAP_Contract_Deliverables_October-2009.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d188-review-of-aawsap-contract-deliverables-october-2009.pdf",
+  "size_bytes": 551489,
+  "sha256": "2ace705eb17fd8ba2c46020cc53b43ee2df16c14a8816e5a720002dae1e92320",
+  "redacted": false,
+  "summary": "This document is an administrative or programmatic record related to the Advanced Aerospace Weapon System Applications Program (AAWSAP), a Defense Intelligence Agency (DIA)-administered program active from 2008 to 2012. AAWSAP’s official scope of work identified 12 technical research areas relating to potential aerospace threats over a time horizon of more than 40 years. As an administrative record, the file documents how AAWSAP was scoped, organized, tasked, funded, or described at a particular point in time.\nThis file contains an internal DIA review of AAWAP contract deliverables produced through October 2009. The reviewing officials and consulting contractors who prepared this report were associated with the broader AAWSAP program.",
+  "score": {
+    "value": 56,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d188-review-of-aawsap-contract-deliverables-october-2009.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d188-review-of-aawsap-contract-deliverables-october-2009.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Washington, D.C."
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/thumbs-112026-release-08/DOW-UAP-D188-Review_of_AAWSAP_Contract_Deliverables_October-2009.jpg",
+  "csv_raw_title": "DOW-UAP-D188, Review of AAWSAP Contract Deliverables October 2009",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d188-review-of-aawsap-contract-deliverables-october-2009.pdf",
+  "audience": {
+    "tldr": "Administrative record from the Defense Intelligence Agency's AAWSAP program: Review of AAWSAP Contract Deliverables October 2009.",
+    "what_we_know": [
+      "War.gov describes AAWSAP as a Defense Intelligence Agency-administered program active from 2008 to 2012.",
+      "Its official scope of work identified 12 technical research areas relating to potential aerospace threats over a time horizon of more than 40 years.",
+      "As an administrative record, the file documents how AAWSAP was scoped, organized, tasked, funded, or described at a particular point in time."
+    ],
+    "what_we_dont": [
+      "This is a contract or programmatic record, not a report of a UAP encounter: it describes no sighting.",
+      "It shows how the program was structured, not what its research found; the technical papers (DIRDs) are separate records in the same release.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "Not applicable: this is a reference document, not an encounter report.",
+    "score_sentence": "Anomalousness Index 56/100 - the rubric default for a document that reports no encounter, not a finding about any event.",
+    "keywords": [
+      "person",
+      "aerospace",
+      "research",
+      "unclassified",
+      "field",
+      "applications",
+      "university",
+      "materials"
+    ]
+  }
+}

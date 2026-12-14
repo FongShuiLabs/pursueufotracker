@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d186-dia-information-memorandum-on-aatip-aawsap-december-2010",
+  "title": "DOW-UAP-D186, DIA Information Memorandum on AATIP (AAWSAP), December 2010",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "December, 2010",
+  "date_released": "2026-11-20",
+  "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d186-dia-information-memorandum-on-aatip-aawsap-december-2010.pdf",
+  "size_bytes": 94329,
+  "sha256": "7cad36cd5860f42d04e786d3960dfb593ea1b9e5c705163adcc2b2121c23ae2e",
+  "redacted": false,
+  "summary": "This document is an administrative or programmatic record related to the Advanced Aerospace Weapon System Applications Program (AAWSAP), a Defense Intelligence Agency (DIA)-administered program active from 2008 to 2012. AAWSAP’s official scope of work identified 12 technical research areas relating to potential aerospace threats over a time horizon of more than 40 years. As an administrative record, the file documents how AAWSAP was scoped, organized, tasked, funded, or described at a particular point in time.\nThis December 2010 DIA information memorandum provides a retrospective summary of the Advanced Aerospace Threat Identification Program (AATIP), describing its congressional origins, contract execution, and accumulated outputs through the end of Fiscal Year 2010. The memo states that the effort was first funded in the Fiscal Year 2008 Defense Supplemental Appropriation Act through a $10 million appropriation sponsored by Senators Harry Reid (D-NV) and Daniel Inouye (D-HI), and that DIA subsequently awarded the contract to Bigelow Aerospace Advanced Space Studies LLC (BAASS), the only bidder. It reports that BAASS produced 26 technical reports in the initial phase and that a further $12 million appropriation in Fiscal Year 2010 supported production of 12 additional reports. The memo also recounts Senator Reid’s June 2009 request for special access protections for the program and DIA’s subsequent conclusion that there were insufficient grounds to classify the program at that level. It concludes by recounting an earlier determination that the program offered limited value to DIA, but upon completion of the term of the contract, could be transitioned to another agency better suited to oversee it.",
+  "score": {
+    "value": 56,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d186-dia-information-memorandum-on-aatip-aawsap-december-2010.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d186-dia-information-memorandum-on-aatip-aawsap-december-2010.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Washington, D.C."
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/thumbs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.jpg",
+  "csv_raw_title": "DOW-UAP-D186, DIA Information Memorandum on AATIP (AAWSAP), December 2010",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d186-dia-information-memorandum-on-aatip-aawsap-december-2010.pdf",
+  "audience": {
+    "tldr": "Administrative record from the Defense Intelligence Agency's AAWSAP program: DIA Information Memorandum on AATIP (AAWSAP), December 2010.",
+    "what_we_know": [
+      "War.gov describes AAWSAP as a Defense Intelligence Agency-administered program active from 2008 to 2012.",
+      "Its official scope of work identified 12 technical research areas relating to potential aerospace threats over a time horizon of more than 40 years.",
+      "As an administrative record, the file documents how AAWSAP was scoped, organized, tasked, funded, or described at a particular point in time."
+    ],
+    "what_we_dont": [
+      "This is a contract or programmatic record, not a report of a UAP encounter: it describes no sighting.",
+      "It shows how the program was structured, not what its research found; the technical papers (DIRDs) are separate records in the same release.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "Not applicable: this is a reference document, not an encounter report.",
+    "score_sentence": "Anomalousness Index 56/100 - the rubric default for a document that reports no encounter, not a finding about any event.",
+    "keywords": [
+      "defense",
+      "reports",
+      "advanced",
+      "aerospace",
+      "program",
+      "secretary",
+      "agency",
+      "project"
+    ]
+  }
+}

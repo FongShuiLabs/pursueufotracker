@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d258-project-blue-book-case-file-washington-d-c-1952",
+  "title": "DOW-UAP-D258, Project Blue Book Case File, Washington, D.C., 1952",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "8/6/1952",
+  "date_released": "2026-12-11",
+  "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D258-Project_Blue_Book_Case_File_Washington_DC-1952.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d258-project-blue-book-case-file-washington-d-c-1952.pdf",
+  "size_bytes": 743641,
+  "sha256": "2513f749fba8ed9d4110e16f60f1d44e9135e62207a606a6339799192362b382",
+  "redacted": false,
+  "summary": "This file documents a report of two bright, disc-shaped objects observed from southeastern Washington, D.C., at approximately 09:15 local time on August 6, 1952. The reporting individual described each object as having the apparent size of a fifty-cent piece and stated that they traveled toward Seat Pleasant, Maryland, and Andrews Air Force Base, Maryland, at a speed he estimated as faster than jet aircraft. He reported that one object followed a straight course while the other circled it.\nThis file contains material associated with Project Blue Book, the 1952–1969 U.S. Air Force program to collect, investigate, and evaluate reports of unidentified flying objects (UFOs). Project Blue Book case materials may include initial reports, correspondence, memoranda, interviews, investigative findings, analytical notes, or administrative records concerning UFO-related incidents.\nAll descriptive and estimative language contained in this report reflects the reporter’s subjective interpretation at the time of the event. Such characterizations should not be interpreted as a conclusive indication of the presence or absence of any intrinsic object features or performance characteristics.",
+  "score": {
+    "value": 56,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d258-project-blue-book-case-file-washington-d-c-1952.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d258-project-blue-book-case-file-washington-d-c-1952.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Washington, D.C."
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/121126/release-09/thumbnails/DOW-UAP-D258-Project_Blue_Book_Case_File_Washington_DC-1952.jpg",
+  "csv_raw_title": "DOW-UAP-D258, Project Blue Book Case File, Washington, D.C., 1952",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d258-project-blue-book-case-file-washington-d-c-1952.pdf",
+  "audience": {
+    "tldr": "Department of Defense record from a military encounter report documenting a UAP encounter (8/6/1952) over Washington, D.C..",
+    "what_we_know": [
+      "Document originates from DoD.",
+      "Encounter dated 8/6/1952.",
+      "Reported location: Washington, D.C.."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 56/100. Top drivers: witness credibility (military_personnel), corroboration (single_witness_instrument).",
+    "keywords": [
+      "report",
+      "intelligence",
+      "usaf",
+      "states",
+      "information",
+      "director",
+      "page",
+      "force"
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d212-unresolved-uap-report-california-1966",
+  "title": "DOW-UAP-D212, Unresolved UAP Report, California, 1966",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "11/30/1966",
+  "date_released": "2026-11-20",
+  "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D212-Unresolved_UAP_Report_California-1966.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d212-unresolved-uap-report-california-1966.pdf",
+  "size_bytes": 7533687,
+  "sha256": "70c42e63e165f1c82f9a0ae19930c7ba261080ad39806cde56f21e030e751004",
+  "redacted": false,
+  "summary": "This file contains a U.S. Air Force Project 10073 Record Card and related correspondence, including drawn depictions, concerning a reported observation of an unidentified flying object from San Pedro, California, on November 30, 1966. Two observers described seeing a bright light in the direction of Catalina Island. The record card summarizes the reported object as white with a red center, brighter than the brightest star, and comparable in brightness to the moon. It records that the object moved northwest and disappeared slowly after an observation lasting approximately five minutes and 10 seconds.\nThe file also includes a March 15, 1967, Air Force letter requesting that one of the reporting individuals complete a technical questionnaire because the information initially received was insufficient for a scientific evaluation. In the completed questionnaire, the observer described seeing the object outdoors from San Pedro at approximately 5:45 p.m. Pacific Standard Time and stated that an airplane appeared to approach before the object began to disappear. The Air Force assessed the reported object as a possible hot-air balloon. However, the file does not document the basis for that assessment.",
+  "score": {
+    "value": 56,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d212-unresolved-uap-report-california-1966.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d212-unresolved-uap-report-california-1966.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "California"
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/thumbs-112026-release-08/DOW-UAP-D212-Unresolved_UAP_Report_California-1966.jpg",
+  "csv_raw_title": "DOW-UAP-D212, Unresolved UAP Report, California, 1966",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d212-unresolved-uap-report-california-1966.pdf",
+  "audience": {
+    "tldr": "Department of Defense record from a military encounter report documenting a UAP encounter (11/30/1966) over California.",
+    "what_we_know": [
+      "Document originates from DoD.",
+      "Encounter dated 11/30/1966.",
+      "Reported location: California."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 56/100. Top drivers: witness credibility (military_personnel), corroboration (single_witness_instrument).",
+    "keywords": [
+      "object",
+      "circle",
+      "page",
+      "time",
+      "know",
+      "other",
+      "when",
+      "show"
+    ]
+  }
+}

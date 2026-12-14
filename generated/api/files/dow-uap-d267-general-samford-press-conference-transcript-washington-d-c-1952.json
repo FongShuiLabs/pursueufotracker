@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d267-general-samford-press-conference-transcript-washington-d-c-1952",
+  "title": "DOW-UAP-D267, General Samford Press Conference Transcript, Washington, D.C., 1952",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "7/29/1952",
+  "date_released": "2026-12-11",
+  "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D267-General_Samford_Press_Conference_Transcript_Washington_DC-1952.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d267-general-samford-press-conference-transcript-washington-d-c-1952.pdf",
+  "size_bytes": 340096,
+  "sha256": "7ca0c7a9d675597ff66d228df7318c7de5106d612122f668491691e7abbb2db7",
+  "redacted": false,
+  "summary": "This file contains a transcript of a July 29, 1952, U.S. Air Force press conference led by Major General John A. Samford, Director of Intelligence, and Major General Roger M. Ramey, Director of Operations. The Air Force convened the press conference following widely publicized radar and visual reports over the Washington, D.C., area during two weekends in July 1952.\nThe transcript records questions and responses concerning the Washington-area reports, radar returns, visual observations, military aircraft interceptor activity, and possible effects of temperature inversions. General Samford stated that the Air Force had found no pattern indicating a threat to the United States and assessed that the recent reports most likely involved natural or atmospheric phenomena rather than vehicles or missiles. He also acknowledged that the Air Force had not resolved a portion of the broader body of UFO reports, largely because the available information lacked data suitable for analysis.\nAudio of the press conference is included in this collection in three parts, under the titles “DOW-UAP-PR171,” “DOW-UAP-PR172,” and “DOW-UAP-PR173.”",
+  "score": {
+    "value": 56,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d267-general-samford-press-conference-transcript-washington-d-c-1952.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d267-general-samford-press-conference-transcript-washington-d-c-1952.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Washington, D.C."
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/121126/release-09/thumbnails/DOW-UAP-D267-General_Samford_Press_Conference_Transcript_Washington_DC-1952.jpg",
+  "csv_raw_title": "DOW-UAP-D267, General Samford Press Conference Transcript, Washington, D.C., 1952",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d267-general-samford-press-conference-transcript-washington-d-c-1952.pdf",
+  "audience": {
+    "tldr": "Department of Defense record from a military encounter report documenting a UAP encounter (7/29/1952) over Washington, D.C..",
+    "what_we_know": [
+      "Document originates from DoD.",
+      "Encounter dated 7/29/1952.",
+      "Reported location: Washington, D.C.."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 56/100. Top drivers: witness credibility (military_personnel), corroboration (single_witness_instrument).",
+    "keywords": [
+      "speaker",
+      "have",
+      "samford",
+      "reporter",
+      "radar",
+      "things",
+      "capt",
+      "well"
+    ]
+  }
+}

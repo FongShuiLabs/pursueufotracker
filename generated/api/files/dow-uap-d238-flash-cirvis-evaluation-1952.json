@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d238-flash-cirvis-evaluation-1952",
+  "title": "DOW-UAP-D238, Flash CIRVIS Evaluation, 1952",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "7/23/1952",
+  "date_released": "2026-12-11",
+  "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D238- Flying_Object_Report_Washington_DC-1952.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d238-flash-cirvis-evaluation-1952.pdf",
+  "size_bytes": 427367,
+  "sha256": "ce9c0d59d004abc754b8b29ef82a6528e40d0d964f55c3c815da47bf3ac186d5",
+  "redacted": false,
+  "summary": "This Department of the Army Staff Communications Office copy of a U.S. Air Force message records a Communications Instructions for Reporting Vital Intelligence Sightings (CIRVIS) flash evaluation, a preliminary Air Force review of a reported sighting considered to be potentially significant to U.S. or Canadian national security. The message states that an Estimates Duty Officer completed a CIRVIS flash evaluation concerning a sighting that that Strategic Air Command reported on July 23, 1952. It states that no additional information was available at the time of transmission. The file does not include the underlying sighting report, identify the location of the incident, describe the reported object or event, or record any interim assessment or final disposition.\nAll descriptive and estimative language contained in this report reflects the reporter’s subjective interpretation at the time of the event. Such characterizations should not be interpreted as a conclusive indication of the presence or absence of any intrinsic object features or performance characteristics.",
+  "score": {
+    "value": 56,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d238-flash-cirvis-evaluation-1952.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d238-flash-cirvis-evaluation-1952.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": null
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/121126/release-09/thumbnails/DOW-UAP-D238-%20Flying_Object_Report_Washington_DC-1952.jpg",
+  "csv_raw_title": "DOW-UAP-D238, Flash CIRVIS Evaluation, 1952",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d238-flash-cirvis-evaluation-1952.pdf",
+  "audience": {
+    "tldr": "Department of Defense record from a military encounter report documenting a UAP encounter (7/23/1952).",
+    "what_we_know": [
+      "Document originates from DoD.",
+      "Encounter dated 7/23/1952.",
+      "Document references: page, message, restricted, department, staff."
+    ],
+    "what_we_dont": [
+      "Specific geographic coordinates are not disclosed.",
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 56/100. Top drivers: witness credibility (military_personnel), corroboration (single_witness_instrument).",
+    "keywords": [
+      "page",
+      "message",
+      "restricted",
+      "department",
+      "staff",
+      "cgairdefcom",
+      "info",
+      "form"
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d243-flying-object-report-maryland-1952",
+  "title": "DOW-UAP-D243, Flying Object Report, Maryland, 1952",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "7/27/1952",
+  "date_released": "2026-12-11",
+  "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D243-Flying_Object_Report_Maryland-1952.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d243-flying-object-report-maryland-1952.pdf",
+  "size_bytes": 512132,
+  "sha256": "cb235060b437ac82b6f0c16da1b99c8ce1b572aabcc0cd298087922df5f74a0c",
+  "redacted": false,
+  "summary": "This Department of the Army Staff Communications Office copy of a U.S. Air Force message message includes a Flying Objects Report, or “FLYOBRPT,” a reporting format used by the U.S. Air Force to transmit information concerning unidentified flying objects. This FLYOBRPT records a report of a light observed from a residence in Mount Rainier, Maryland, at approximately 04:00 local time on July 27, 1952. The reporting individual described the light as a “vivid orange ball of fire” visible for several seconds through a window screen. She reported that it initially appeared as a straight line, moved along a curved path, appeared to become round and grow larger, and then faded from view. She reported that she did not hear any sound from the object, and that the light did not illuminate the surrounding sky. The report was relayed to HQ Command Post, whereafter a duty officer called the observer for more complete details. \nAll descriptive and estimative language contained in this report reflects the reporter’s subjective interpretation at the time of the event. Such characterizations should not be interpreted as a conclusive indication of the presence or absence of any intrinsic object features or performance characteristics.",
+  "score": {
+    "value": 56,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d243-flying-object-report-maryland-1952.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d243-flying-object-report-maryland-1952.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Maryland"
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/121126/release-09/thumbnails/DOW-UAP-D243-Flying_Object_Report_Maryland-1952.jpg",
+  "csv_raw_title": "DOW-UAP-D243, Flying Object Report, Maryland, 1952",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d243-flying-object-report-maryland-1952.pdf",
+  "audience": {
+    "tldr": "Department of Defense record from a military encounter report documenting a UAP encounter (7/27/1952) over Maryland.",
+    "what_we_know": [
+      "Document originates from DoD.",
+      "Encounter dated 7/27/1952.",
+      "Reported location: Maryland."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 56/100. Top drivers: witness credibility (military_personnel), corroboration (single_witness_instrument).",
+    "keywords": [
+      "page",
+      "restricted",
+      "message",
+      "afoin",
+      "observer",
+      "department",
+      "staff",
+      "wright"
+    ]
+  }
+}

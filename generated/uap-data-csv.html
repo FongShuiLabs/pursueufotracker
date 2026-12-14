@@ -100,13 +100,13 @@
   <div class="breadcrumb"><a href="/">PURSUE Tracker</a> &nbsp;/&nbsp; uap-data.csv (verified mirror)</div>
 
   <h1>uap-data.csv</h1>
-  <p class="dek">The canonical data file behind the PURSUE UAP disclosure - the CSV that war.gov publishes at <code>/Portals/1/Interactive/2026/UFO/uap-data.csv</code>, listing every released file across all seven releases. This page serves a SHA-256-verified mirror of the current version, plus the complete revision history since the program launched on May 8, 2026.</p>
+  <p class="dek">The canonical data file behind the PURSUE UAP disclosure - the CSV that war.gov publishes at <code>/Portals/1/Interactive/2026/UFO/uap-data.csv</code>, listing every released file across all nine releases. This page serves a SHA-256-verified mirror of the current version, plus the complete revision history since the program launched on May 8, 2026.</p>
 
   <div class="download-hero">
     <a class="btn" href="/data/uap-data.csv" download="uap-data.csv" onclick="window.plausible&&plausible('CsvDownload')">⬇ Download uap-data.csv</a>
     <div class="meta">
-      <strong>478 rows</strong> · text/csv<br>
-      SHA-256: <span style="word-break:break-all">92b3ec7dd87286ea7092a33b476566b4416d3bb02970b02757b237d8322fe81a</span><br>
+      <strong>602 rows</strong> · text/csv<br>
+      SHA-256: <span style="word-break:break-all">d003b03368b9c44d25fbe7c7c3014611b8156d06314656a77dd72e41dced3a52</span><br>
       Matches war.gov's live file as of the last poller check
     </div>
   </div>
@@ -118,7 +118,7 @@
   <ul>
     <li><strong>The original URL rejects most tools.</strong> War.gov's edge blocks curl, wget, Python requests, and most scripted fetches with HTTP 403 unless the request presents a full browser TLS fingerprint and a warmed session against <code>/UFO/</code> first. If you've hit a 403 trying to script against it, that's why. This mirror is a plain static file - fetch it however you like.</li>
     <li><strong>The URL has already changed once.</strong> The file was originally published as <code>uap-csv.csv</code>; war.gov renamed it to <code>uap-data.csv</code>, and the old URL now returns 404. If war.gov moves it again, this page stays put.</li>
-    <li><strong>The contents change without announcement.</strong> War.gov has revised this file at least ten times since May 8, 2026 - restructuring rows, renaming entries, and adding new releases - without any changelog. Our automated poller checks the live file several times a day and records every change; the full history is below.</li>
+    <li><strong>The contents change without announcement.</strong> War.gov has revised this file at least fourteen times since May 8, 2026 - restructuring rows, renaming entries, and adding new releases - without any changelog. Our automated poller checks the live file several times a day and records every change; the full history is below.</li>
   </ul>
 
   <p>Verification: hash your download with <code>sha256sum uap-data.csv</code> (or <code>certutil -hashfile uap-data.csv SHA256</code> on Windows) and compare against the hash above, which is recomputed from the live war.gov file by the poller. If war.gov publishes a new version, this page updates with the new hash and the old version's hash stays in the revision table - nothing is silently replaced.</p>
@@ -163,7 +163,9 @@
       <tr><td class="mono">2026-09-18 16:58</td><td class="hl">447</td><td>+1</td><td class="mono">19e6dd7a69d5c41c</td><td>Release 06 (one further row added the same day; +72 files against Release 05: 15 videos, one audio recording and 56 documents - the first Local Law Enforcement records (five files from Colorado), 44 records from the AAWSAP program, and a 1952 film of reported UFOs near Tremonton, Utah with its Project Blue Book files)</td></tr>
       <tr><td class="mono">2026-09-24 21:15</td><td class="hl">450</td><td class="hl">+3</td><td class="mono">c3f8209ef5f53a12</td><td>Release 06 amended (three more Release 06 files: transcripts LLE-UAP-D002, D003 and D004 of three Colorado police videos. The same revision retitled LLE-UAP-PR004 from &ldquo;Colorado, October 2023&rdquo; to &ldquo;Colorado, January 2024&rdquo;, the month given in its own description (its Incident Date column still reads October 2023), re-paired transcript LLE-UAP-D001 from PR004 to PR001, and replaced the PDF at D001&rsquo;s URL with a different document - details on <a href="/revisions" style="color:#52b4ff">/revisions</a>)</td></tr>
       <tr><td class="mono">2026-10-23 13:16</td><td class="hl">478</td><td class="hl">+28</td><td class="mono">096ef2c0058abd41</td><td>Release 07 (+28 files, all PDF documents: 25 Department of War records, among them nine more AAWSAP records, ten Air Force intelligence and flying object reports from 1952 to 1957 and four Catalina Island files; an FBI FD-302; and two 1960s records on recovering space debris. The same revision retitled DOW-UAP-D042 from &ldquo;Range Fouler Debrief, Japan, 2023&rdquo; to &ldquo;Range Fouler Debrief, Arabian Gulf, 2023&rdquo; and gave it a new file URL; its page on this site keeps its original address)</td></tr>
-      <tr><td class="mono">2026-10-26 23:15</td><td class="hl">478</td><td>0</td><td class="mono">92b3ec7dd87286ea</td><td>Release 07 revised - current version. No rows added or removed. War.gov rewrote all 478 Release Date values and 159 Incident Date values with four-digit years, added a sentence to FBI-UAP-D043&rsquo;s description about nine FBI forensic sketches, and dropped one empty trailing column. We re-hashed all 28 Release 07 PDFs and DOW-UAP-D042 on November 1: unchanged. One rewritten date is wrong in war.gov&rsquo;s file: NASA-UAP-D013 (Mercury Atlas 7, May 24, 1962) now reads 5/24/2962. This mirror keeps war.gov&rsquo;s exact bytes; our file page shows 1962</td></tr>
+      <tr><td class="mono">2026-10-26 23:15</td><td class="hl">478</td><td>0</td><td class="mono">92b3ec7dd87286ea</td><td>Release 07 revised. No rows added or removed. War.gov rewrote all 478 Release Date values and 159 Incident Date values with four-digit years, added a sentence to FBI-UAP-D043&rsquo;s description about nine FBI forensic sketches, and dropped one empty trailing column. We re-hashed all 28 Release 07 PDFs and DOW-UAP-D042 on November 1: unchanged. One rewritten date is wrong in war.gov&rsquo;s file: NASA-UAP-D013 (Mercury Atlas 7, May 24, 1962) now reads 5/24/2962. This mirror keeps war.gov&rsquo;s exact bytes; our file page shows 1962</td></tr>
+      <tr><td class="mono">2026-11-20 12:40</td><td class="hl">521</td><td class="hl">+43</td><td class="mono">bae7455d6b5dff3a</td><td>Release 08 (+43 rows). This state was not kept, so its exact contents are not established; the later file dates 43 rows November 20, 2026: 40 documents and three videos - 37 Department of War records, among them 17 Air Intelligence Information Reports from 1956 and 1957, eight unresolved UAP reports from California dated 1949 to 1966, eight more AAWSAP records and three Central Command sensor videos - and six 1952 CIA records</td></tr>
+      <tr><td class="mono">2026-12-12 05:43</td><td class="hl">602</td><td class="hl">+81</td><td class="mono">d003b03368b9c44d</td><td>Release 09 - current version (+81 files: 78 documents and three audio recordings - 67 Department of War records, among them 57 records from 1952, nearly all from Washington, D.C., Virginia and Maryland, with the July 29, 1952 Samford press conference; twelve FAA SkyWatch incident reports and two National Archives records, the first from either agency). War.gov dates the release December 11; the poller first recorded this state the next morning. A 602-row version we fetched directly from war.gov on December 11 at 15:53 UTC (6f4344145f8438cb) differed from it only in whitespace and one thumbnail link. Compared with the October 26 file, all Release Date and Incident Date values are back to two-digit years and the Featured flag has moved from eight Release 07 rows to 13 Release 09 rows; whether those changes came on November 20 or December 11 is not established, because the November 20 state was not kept. Seven new Incident Date values are wrong in war.gov&rsquo;s file: six match what a spreadsheet shows when a bare year is typed into a date cell (the year 2026 displays as 7/18/05, and 7/18/05 is what the CSV gives for two files titled 2026), and DOW-UAP-D186 reads 12/10/26 although its title says December 2010. This mirror keeps war.gov&rsquo;s exact bytes; our file pages show the year from each title</td></tr>
     </tbody>
   </table></div>
 
@@ -188,12 +190,12 @@
       <a href="/api">
         <span class="k">API</span>
         <strong>files.json - the enriched dataset</strong>
-        <span>All 478 files as JSON with Anomalousness Index scores, SHA-256 hashes, transcripts, and mirror URLs. Free, no key required.</span>
+        <span>All 602 files as JSON with Anomalousness Index scores, SHA-256 hashes, transcripts, and mirror URLs. Free, no key required.</span>
       </a>
       <a href="/verify">
         <span class="k">TOOL</span>
         <strong>Verify any file against war.gov</strong>
-        <span>Check any of the 478 mirrored files byte-for-byte against what war.gov currently serves.</span>
+        <span>Check any of the 602 mirrored files byte-for-byte against what war.gov currently serves.</span>
       </a>
     </div>
   </section>
@@ -229,7 +231,7 @@
     </div>
     <div>
       <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#52ffb4;margin-bottom:12px">TOOLS</div>
-      <a href="/search" style="display:block;color:#a8b8cc;text-decoration:none;margin-bottom:7px">Search All 478 Files</a>
+      <a href="/search" style="display:block;color:#a8b8cc;text-decoration:none;margin-bottom:7px">Search All 602 Files</a>
       <a href="/timeline" style="display:block;color:#a8b8cc;text-decoration:none;margin-bottom:7px">Timeline 1948-2026</a>
       <a href="/verify" style="display:block;color:#a8b8cc;text-decoration:none;margin-bottom:7px">Verify vs war.gov</a>
       <a href="/uap-data-csv" style="display:block;color:#a8b8cc;text-decoration:none;margin-bottom:7px">uap-data.csv Mirror</a>

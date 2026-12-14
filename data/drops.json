@@ -217,11 +217,56 @@
         }
       ],
       "status": "verified"
+    },
+    {
+      "id": "drop-08-2026-11-20",
+      "number": 8,
+      "date": "2026-11-20",
+      "title": "Drop 08 - 1957 Air Force Reports, Eight More AAWSAP Records, and Six 1952 CIA Files",
+      "summary": "PURSUE Release 08 added 43 files to the archive - 40 documents and three videos - bringing the total to 521. War.gov published them on November 20, 2026. The Department of War contributed 37 and the CIA six. Seventeen are U.S. Air Force Air Intelligence Information Reports, sixteen from 1957 and one from 1956, from Virginia, Massachusetts, Texas, Nebraska, New Mexico, Washington, Michigan, California, Japan, Iran and Peru. Eight are Unresolved UAP Reports from California dated 1949 to 1966, among them a December 1953 report by Lockheed Aircraft Corporation personnel that the company's chief engineer, Clarence L. Johnson, sent to the Air Technical Intelligence Center (DOW-UAP-D206). Eight are records of the Advanced Aerospace Weapon System Applications Program (AAWSAP): the August 2008 statement of work, a June 2009 letter from Senator Harry Reid, a July 2009 BAASS ten-month report, two talking papers and two reviews from 2009, and a December 2010 DIA information memorandum on AATIP. The six CIA files are 1952 records on UFOs and \"flying saucers\", among them an October 13, 1952 memorandum assessing them as a potential national security concern. The last four come from AARO: a slide summarizing its preliminary analysis of an unresolved 2023 radar detection (DOW-UAP-D165), and three U.S. Central Command sensor videos reported to AARO as unresolved UAP in the Middle East, dated 2020, 2023 and 2026. Three of the 43 files are flagged as redacted.",
+      "agencies": [
+        "CIA",
+        "DoD"
+      ],
+      "file_count": 43,
+      "video_count": 3,
+      "doc_count": 40,
+      "image_count": 0,
+      "redacted_count": 3,
+      "headline_files": [
+        "dow-uap-d206-unresolved-uap-report-california-1953",
+        "cia-uap-d028-assessment-of-national-security-issues-relating-to-flying-saucers-1",
+        "dow-uap-d165-unresolved-radar-detection-north-america-2023"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "drop-09-2026-12-11",
+      "number": 9,
+      "date": "2026-12-11",
+      "title": "Drop 09 - Washington, D.C. in 1952, the Samford Press Conference, and the First FAA Files",
+      "summary": "PURSUE Release 09 added 81 files to the archive - 78 documents and three audio recordings - bringing the total to 602. War.gov published them on December 11, 2026. The Department of War contributed 67. Fifty-seven are records from 1952: 55 are dated July or August 1952, and 55 come from Washington, D.C., Virginia or Maryland. They are 18 Project Blue Book case files, 16 Flying Object Reports, 14 Air Intelligence Information Reports, two folders of the Project Blue Book July 1952 file, an excerpt from a USAF UFO report, a Flash CIRVIS evaluation, a U.S. Air Force flying discs file covering July and August 1952, and the July 29, 1952 Air Force press conference led by Major General John A. Samford, both as a transcript (DOW-UAP-D267) and as three audio recordings that the CSV pairs with it. A separate Air Force collection covers flying disc reports from March 1948 to July 1952 (DOW-UAP-D277). Eight are U.S. Navy Aviation Hazard Reports from the Atlantic Ocean dated 2013 to 2019, and one is a 2026 AARO memorandum for record titled Smoke Object, recording a debrief of two Federal personnel who reported a smoke-like object at a sensitive national security site. Two agencies appear in the archive for the first time: the Federal Aviation Administration, with twelve SkyWatch incident reports dated 2015 to 2024, and the National Archives, with two records of informal correspondence from the George W. Bush Presidential Library, from 2004 and 2006. Nineteen of the 81 files are flagged as redacted.",
+      "agencies": [
+        "DoD",
+        "FAA",
+        "NARA"
+      ],
+      "file_count": 81,
+      "video_count": 3,
+      "doc_count": 78,
+      "image_count": 0,
+      "redacted_count": 19,
+      "headline_files": [
+        "dow-uap-d267-general-samford-press-conference-transcript-washington-d-c-1952",
+        "faa-uap-d001-skywatch-incident-report-atlantic-ocean-2015",
+        "dow-uap-d276-smoke-object-aaro-memorandum-for-record-2026"
+      ],
+      "status": "verified"
     }
   ],
   "expected_next": {
     "status": "monitoring",
-    "note": "The Department of War has said files will be added on a rolling basis, but no schedule has ever been announced. The seven releases so far came 14, 21, 28, 28, 42, and 35 days apart - Release 07 landed on October 23, 2026. We do not publish a predicted date. This tracker checks war.gov automatically, several times a day, and logs a release here whenever it lands.",
-    "as_of": "2026-10-26"
+    "note": "The Department of War has said files will be added on a rolling basis, but no schedule has ever been announced. The nine releases so far came 14, 21, 28, 28, 42, 35, 28, and 21 days apart - Release 09 landed on December 11, 2026. We do not publish a predicted date. This tracker checks war.gov automatically, several times a day, and logs a release here whenever it lands.",
+    "as_of": "2026-12-14"
   }
 }

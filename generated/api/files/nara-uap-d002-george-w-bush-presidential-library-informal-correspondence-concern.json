@@ -1,0 +1,104 @@
+{
+  "id": "nara-uap-d002-george-w-bush-presidential-library-informal-correspondence-concern",
+  "title": "NARA-UAP-D002, George W. Bush Presidential Library, Informal Correspondence Concerning a Flying Disk Observation, 2004",
+  "category": "intel",
+  "agency": "NARA",
+  "type": "pdf",
+  "date_event": "3/12/2004",
+  "date_released": "2026-12-11",
+  "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/NARA-UAP-D002-George_W_Bush_Presidential_Library_Informal_Correspondence_Concerning_a_Flying_Disk_Observation_2004.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/nara-uap-d002-george-w-bush-presidential-library-informal-correspondence-concern.pdf",
+  "size_bytes": 72126,
+  "sha256": "9247249ff6bc55c63df41484f72c4475939c9ce179918b9f665cea827a60cd23",
+  "redacted": false,
+  "summary": "This file contains a record from the George W. Bush Presidential Library, a presidential library administered by the National Archives and Records Administration. Records held by presidential libraries vary in their original purpose and official significance. They may document formal government proceedings or decisions, internal and external communications, administrative activities, or personal and informal correspondence preserved among an administration’s records.\nThis file contains an informal March 12, 2004, email from Mr. Daniel K. Wilmot to Ms. Catherine J. Martin and Ms. Lori J. Raad with the subject “Funny True Story.” The email reproduces a narrative concerning Mr. and Mrs. Dan Wilmot’s reported observation of a glowing, oval-shaped object over Roswell, New Mexico. According to the narrative, the Wilmots observed the object for approximately 40 to 50 seconds as it traveled northwest during an evening in July 1947. Mr. Wilmot estimated its altitude, speed, and dimensions and compared its appearance to two inverted saucers placed together. The narrative states that Mr. Wilmot heard no sound, while Mrs. Wilmot reported briefly hearing a “swishing” sound. It also associates the account with the contemporaneous announcement that Roswell Army Air Field had recovered a “flying disk.”\nWhen a record contains individual views or accounts, those statements are attributable to the identified author or source and do not necessarily represent the official positions of the National Archives and Records Administration, the George W. Bush Presidential Library, or the U.S. Government. Inclusion in the holdings of a presidential library reflects a record’s archival provenance and does not, by itself, establish the factual accuracy of every statement it contains or validate or invalidate any underlying claim.",
+  "score": {
+    "value": 50,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "civilian_credentialed",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "civilian_credentialed",
+        "value": 50,
+        "weight": 0.2,
+        "contribution": 10.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/nara-uap-d002-george-w-bush-presidential-library-informal-correspondence-concern.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/nara-uap-d002-george-w-bush-presidential-library-informal-correspondence-concern.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Washington, D.C."
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/121126/release-09/thumbnails/NARA-UAP-D002-George_W_Bush_Presidential_Library_Informal_Correspondence_Concerning_a_Flying_Disk_Observation_2004.jpg",
+  "csv_raw_title": "NARA-UAP-D002, George W. Bush Presidential Library, Informal Correspondence Concerning a Flying Disk Observation, 2004",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/nara-uap-d002-george-w-bush-presidential-library-informal-correspondence-concern.pdf",
+  "audience": {
+    "tldr": "National Archives record documenting a UAP encounter (3/12/2004) over Washington, D.C..",
+    "what_we_know": [
+      "Document originates from NARA.",
+      "Encounter dated 3/12/2004.",
+      "Reported location: Washington, D.C.."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 50/100. Top drivers: corroboration (single_witness_instrument), witness credibility (civilian_credentialed).",
+    "keywords": [
+      "wilmot",
+      "said",
+      "like",
+      "though",
+      "object",
+      "feet",
+      "time",
+      "story"
+    ]
+  }
+}

@@ -48,6 +48,8 @@ def _agency_blurb(agency: str) -> str:
         "DoD":  "Department of Defense record",
         "STATE":"State Department diplomatic cable",
         "LLE": "Local law enforcement record",
+        "FAA": "FAA incident report",
+        "NARA": "National Archives record",
         "OTHER":"Federal record",
     }.get(agency, "Federal record")
 

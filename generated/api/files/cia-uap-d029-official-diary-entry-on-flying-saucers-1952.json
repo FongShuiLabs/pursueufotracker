@@ -1,0 +1,104 @@
+{
+  "id": "cia-uap-d029-official-diary-entry-on-flying-saucers-1952",
+  "title": "CIA-UAP-D029, Official Diary Entry on “Flying Saucers,” 1952",
+  "category": "intel",
+  "agency": "CIA",
+  "type": "pdf",
+  "date_event": "10/28/1952",
+  "date_released": "2026-11-20",
+  "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/CIA-UAP-D029-Official_Diary_Entry_on_Flying_Saucers-1952.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/cia-uap-d029-official-diary-entry-on-flying-saucers-1952.pdf",
+  "size_bytes": 699347,
+  "sha256": "c16239abc63bf145befc043e768e6b63231dfe73b944ee64a0f2de498ff80c0f",
+  "redacted": false,
+  "summary": "This 28 October 1952 entry in a Central Intelligence Agency (CIA) official diary records a discussion of new information concerning “flying saucers.” Mr. Clark reported that CIA had received additional information, including reports of objects observed from the ground by individuals the entry characterized as relatively reliable.\nThe entry notes that the absence of reported noise or flaring associated with certain reports posed a theoretical difficulty for interpreting them. It further states that several scientists had presented papers describing a possible propulsion method that would not involve noise or flares. Dr. Clark proposed a briefing on the subject and recommended bringing the information to the attention of the U.S. Air Force and the Research and Development Board; the diary’s author concurred.",
+  "score": {
+    "value": 58,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "federal_agent",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "federal_agent",
+        "value": 90,
+        "weight": 0.2,
+        "contribution": 18.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/cia-uap-d029-official-diary-entry-on-flying-saucers-1952.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/cia-uap-d029-official-diary-entry-on-flying-saucers-1952.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Washington, D.C."
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/thumbs-112026-release-08/CIA-UAP-D029-Official_Diary_Entry_on_Flying_Saucers-1952.jpg",
+  "csv_raw_title": "CIA-UAP-D029, Official Diary Entry on “Flying Saucers,” 1952",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/cia-uap-d029-official-diary-entry-on-flying-saucers-1952.pdf",
+  "audience": {
+    "tldr": "Federal record documenting a UAP encounter (10/28/1952) over Washington, D.C..",
+    "what_we_know": [
+      "Document originates from CIA.",
+      "Encounter dated 10/28/1952.",
+      "Reported location: Washington, D.C.."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 58/100. Top drivers: witness credibility (federal_agent), corroboration (single_witness_instrument).",
+    "keywords": [
+      "have",
+      "training",
+      "paper",
+      "information",
+      "informed",
+      "general",
+      "course",
+      "talk"
+    ]
+  }
+}

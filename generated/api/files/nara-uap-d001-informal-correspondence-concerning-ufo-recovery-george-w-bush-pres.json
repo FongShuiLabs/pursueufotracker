@@ -1,0 +1,104 @@
+{
+  "id": "nara-uap-d001-informal-correspondence-concerning-ufo-recovery-george-w-bush-pres",
+  "title": "NARA-UAP-D001, Informal Correspondence Concerning UFO Recovery, George W. Bush Presidential Library, 2006",
+  "category": "intel",
+  "agency": "NARA",
+  "type": "pdf",
+  "date_event": "3/28/2006",
+  "date_released": "2026-12-11",
+  "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/NARA-UAP-D001-George_W_Bush_Presidential_Library_Informal_Correspondence_Concerning_UFO_Recovery_2006.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/nara-uap-d001-informal-correspondence-concerning-ufo-recovery-george-w-bush-pres.pdf",
+  "size_bytes": 72909,
+  "sha256": "753962c11478655fa71591a656d9f7e1c7f33fe799a0401dedad879a03ce3499",
+  "redacted": false,
+  "summary": "This file contains a record from the George W. Bush Presidential Library, a presidential library administered by the National Archives and Records Administration. Records held by presidential libraries vary in their original purpose and official significance. They may document formal government proceedings or decisions, internal and external communications, administrative activities, or personal and informal correspondence preserved among an administration’s records. \nThis file contains an informal March 28, 2006, email from Mr. Robert Biby to Mr. Kurt F. Schmid concerning a third-party account of an alleged UFO recovery. Mr. Biby wrote that a retired federal employee told him he had guarded a body reportedly recovered from a downed “flying saucer” near the Canadian border and Minot Air Force Base (Minot AFB), North Dakota, during the mid-1960s. Mr. Biby further relayed the individual’s claim that U.S. personnel recovered the alleged craft before Canadian authorities arrived and temporarily transported the reported body or bodies to Minot AFB. Mr. Biby emphasized the individual’s credibility and rejected several alternative explanations for the alleged body.\nWhen a record contains individual views or accounts, those statements are attributable to the identified author or source and do not necessarily represent the official positions of the National Archives and Records Administration, the George W. Bush Presidential Library, or the U.S. Government. Inclusion in the holdings of a presidential library reflects a record’s archival provenance and does not, by itself, establish the factual accuracy of every statement it contains or validate or invalidate any underlying claim.",
+  "score": {
+    "value": 50,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "civilian_credentialed",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "civilian_credentialed",
+        "value": 50,
+        "weight": 0.2,
+        "contribution": 10.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/nara-uap-d001-informal-correspondence-concerning-ufo-recovery-george-w-bush-pres.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/nara-uap-d001-informal-correspondence-concerning-ufo-recovery-george-w-bush-pres.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Washington, D.C."
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/121126/release-09/thumbnails/NARA-UAP-D001-George_W_Bush_Presidential_Library_Informal_Correspondence_Concerning_UFO_Recovery_2006.jpg",
+  "csv_raw_title": "NARA-UAP-D001, Informal Correspondence Concerning UFO Recovery, George W. Bush Presidential Library, 2006",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/nara-uap-d001-informal-correspondence-concerning-ufo-recovery-george-w-bush-pres.pdf",
+  "audience": {
+    "tldr": "National Archives record documenting a UAP encounter (3/28/2006) over Washington, D.C..",
+    "what_we_know": [
+      "Document originates from NARA.",
+      "Encounter dated 3/28/2006.",
+      "Reported location: Washington, D.C.."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 50/100. Top drivers: corroboration (single_witness_instrument), witness credibility (civilian_credentialed).",
+    "keywords": [
+      "body",
+      "high",
+      "kurt",
+      "subject",
+      "mention",
+      "actually",
+      "alien",
+      "minot"
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d242-flying-object-report-virginia-1952",
+  "title": "DOW-UAP-D242, Flying Object Report, Virginia, 1952",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "7/28/1952",
+  "date_released": "2026-12-11",
+  "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D242-Flying_Object_Report_Virginia-1952.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d242-flying-object-report-virginia-1952.pdf",
+  "size_bytes": 698964,
+  "sha256": "4a362e425aa0af4924087569da777cfb7989435ff1b45f001554a11f87a3d45d",
+  "redacted": false,
+  "summary": "This Department of the Army Staff Communications Office copy of a U.S. Air Force message includes a Flying Objects Report, or “FLYOBRPT,” a reporting format used by the U.S. Air Force to transmit information concerning unidentified flying objects. This FLYOBRPT records a report of an object observed from a residence near Herndon, Virginia, at 21:13 local time on July 28, 1952. The observer described the object as a large, vivid, amber-colored ball with a circular shape. He reported that it moved “not too rapidly” northwest from a position approximately four to five miles east of Herndon at an estimated altitude of 2,000 feet before disappearing. The observer reported that the object made no sound and left no trail or exhaust. He and three members of his family reportedly observed the object for approximately three minutes. The message states that telephone checks with Andrews Air Force Base (AFB) and Washington National Airport approach control produced no corroborating information. \nAll descriptive and estimative language contained in this report reflects the reporter’s subjective interpretation at the time of the event. Such characterizations should not be interpreted as a conclusive indication of the presence or absence of any intrinsic object features or performance characteristics.",
+  "score": {
+    "value": 56,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d242-flying-object-report-virginia-1952.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d242-flying-object-report-virginia-1952.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Virginia"
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/121126/release-09/thumbnails/DOW-UAP-D242-Flying_Object_Report_Virginia-1952.jpg",
+  "csv_raw_title": "DOW-UAP-D242, Flying Object Report, Virginia, 1952",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d242-flying-object-report-virginia-1952.pdf",
+  "audience": {
+    "tldr": "Department of Defense record from a military encounter report documenting a UAP encounter (7/28/1952) over Virginia.",
+    "what_we_know": [
+      "Document originates from DoD.",
+      "Encounter dated 7/28/1952.",
+      "Reported location: Virginia."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 56/100. Top drivers: witness credibility (military_personnel), corroboration (single_witness_instrument).",
+    "keywords": [
+      "page",
+      "message",
+      "form",
+      "restricted",
+      "atic",
+      "negative",
+      "department",
+      "staff"
+    ]
+  }
+}

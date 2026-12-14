@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d228-air-intelligence-information-report-virginia-1952",
+  "title": "DOW-UAP-D228, Air Intelligence Information Report, Virginia, 1952",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "8/11/1952",
+  "date_released": "2026-12-11",
+  "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D228-Air_Intelligence_Information_Report_Virginia-1952.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d228-air-intelligence-information-report-virginia-1952.pdf",
+  "size_bytes": 5659783,
+  "sha256": "7a26707375e7d1021e463830114444f372d7d22994c81ce3d36cb01dab10825d",
+  "redacted": false,
+  "summary": "This Air Intelligence Information Report (AIIR) records reported observations of seven “yellowish-orange” lights in the Hampton, Virginia, area on August 11, 1952. The report states that observers first saw two lights at approximately 21:30 local time while driving along Route 134 from Pine Chapel toward Hampton. After stopping near the intersection of Freeman Drive and Route 134, the observers reported four additional lights. At approximately 2200, the driver reported observing a seventh light of similar appearance while returning along the same route.\nThe report estimates the first two lights at approximately 500 feet and assesses their apparent rate of travel at approximately 400 miles per hour. The observer described the additional lights as pea-sized and reported that they appeared to travel southwest from Fort Monroe, Virginia, toward Franklin, Virginia. He further stated that the first two lights appeared to climb, reverse course, and proceed southwest without apparent deceleration; he described the seventh light as appearing low, near the treetops.\nThis document is an AIIR, a standardized U.S. Air Force reporting form used to record raw information of potential intelligence value for later analysis. The form served as a primary vehicle for U.S. Air Force field intelligence collection throughout the early Cold War, until defense-wide reporting standards were established in the early 1960s.\nAll descriptive and estimative language contained in this report reflects the reporter’s subjective interpretation at the time of the event. Such characterizations should not be interpreted as a conclusive indication of the presence or absence of any intrinsic object features or performance characteristics.",
+  "score": {
+    "value": 56,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d228-air-intelligence-information-report-virginia-1952.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d228-air-intelligence-information-report-virginia-1952.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Virginia"
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/121126/release-09/thumbnails/DOW-UAP-D228-Air_Intelligence_Information_Report_Virginia-1952.jpg",
+  "csv_raw_title": "DOW-UAP-D228, Air Intelligence Information Report, Virginia, 1952",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d228-air-intelligence-information-report-virginia-1952.pdf",
+  "audience": {
+    "tldr": "Department of Defense record from a military encounter report documenting a UAP encounter (8/11/1952) over Virginia.",
+    "what_we_know": [
+      "Document originates from DoD.",
+      "Encounter dated 8/11/1952.",
+      "Reported location: Virginia."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 56/100. Top drivers: witness credibility (military_personnel), corroboration (single_witness_instrument).",
+    "keywords": [
+      "control",
+      "objects",
+      "flight",
+      "areas",
+      "summers",
+      "area",
+      "radio",
+      "flying"
+    ]
+  }
+}

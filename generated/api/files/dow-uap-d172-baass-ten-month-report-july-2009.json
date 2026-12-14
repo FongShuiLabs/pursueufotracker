@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d172-baass-ten-month-report-july-2009",
+  "title": "DOW-UAP-D172, BAASS Ten-Month Report, July 2009",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "7/30/2009",
+  "date_released": "2026-11-20",
+  "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D172-BAASS_Ten_Month_Report_July-2009.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d172-baass-ten-month-report-july-2009.pdf",
+  "size_bytes": 65880859,
+  "sha256": "e77a2ce47520686fe2cacc55ce8fdf7820a7614a4eefe9cc0c75b19dff7f4472",
+  "redacted": false,
+  "summary": "This document is an administrative, programmatic, or contractor-produced record related to the Advanced Aerospace Weapon System Applications Program (AAWSAP), a Defense Intelligence Agency (DIA)-administered program active from 2008 to 2012. AAWSAP’s official scope of work identified 12 technical research areas relating to potential aerospace threats over a time horizon of more than 40 years. As part of the broader program record, the file documents how AAWSAP was scoped, organized, tasked, funded, executed, or described at a particular point in time.\nThis file contains a program report produced by Bigelow Aerospace Advanced Space Studies (BAASS), summarizing its work under the AAWSAP contract through July 30, 2009, while also including substantial forward-looking discussion of planned or proposed work. It includes unresolved internal process questions and comparative assessments of equipment options.\nIn addition to documenting the production of a series of technical research papers, the report describes archival and documentary research concerning historical incidents reported to involve unidentified anomalous phenomena. The report also documents BAASS inquiries into parapsychological and paranormal phenomena, including research activities at a Utah site with a reported history of anomalous activity.",
+  "score": {
+    "value": 56,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d172-baass-ten-month-report-july-2009.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d172-baass-ten-month-report-july-2009.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Las Vegas, Nevada"
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/thumbs-112026-release-08/DOW-UAP-D172-BAASS_Ten_Month_Report_July-2009.jpg",
+  "csv_raw_title": "DOW-UAP-D172, BAASS Ten-Month Report, July 2009",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d172-baass-ten-month-report-july-2009.pdf",
+  "audience": {
+    "tldr": "Department of Defense record from a military encounter report documenting a UAP encounter (7/30/2009) over Las Vegas, Nevada.",
+    "what_we_know": [
+      "Document originates from DoD.",
+      "Encounter dated 7/30/2009.",
+      "Reported location: Las Vegas, Nevada."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 56/100. Top drivers: witness credibility (military_personnel), corroboration (single_witness_instrument).",
+    "keywords": [
+      "page",
+      "baass",
+      "information",
+      "have",
+      "object",
+      "will",
+      "events",
+      "reports"
+    ]
+  }
+}

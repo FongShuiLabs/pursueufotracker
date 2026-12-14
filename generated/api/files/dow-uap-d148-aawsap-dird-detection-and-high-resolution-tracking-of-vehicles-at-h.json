@@ -66,14 +66,14 @@
   "extracted": {
     "text_path": "extracted/pdf-text/dow-uap-d148-aawsap-dird-detection-and-high-resolution-tracking-of-vehicles-at-h.txt",
     "transcript_path": null,
-    "thumbnail_path": null
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d148-aawsap-dird-detection-and-high-resolution-tracking-of-vehicles-at-h.jpg"
   },
   "geo": {
     "lat": null,
     "lng": null,
     "place": "Las Vegas, Nevada"
   },
-  "thumbnail_url": "https://www.war.gov/medialink/ufo/sept-18/release-06/thumbs/DOW-UAP-D148_AAWSAP-DIRD-Detection-and-High-Resolution-Tracking-of-Vehicles-at-Hypersonic-Velocities-November-20-2010.jpg",
+  "thumbnail_url": "https://war.gov/Portals/1/Interactive/2026/UFO/release-06/DOW-UAP-D148_AAWSAP-DIRD-Detection-and-High-Resolution-Tracking-of-Vehicles-at-Hypersonic-Velocities-November-20-2010.png",
   "csv_raw_title": "DOW-UAP-D148, AAWSAP DIRD, Detection and High-Resolution Tracking of Vehicles at Hypersonic Velocities, November 2010",
   "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d148-aawsap-dird-detection-and-high-resolution-tracking-of-vehicles-at-h.pdf",
   "audience": {

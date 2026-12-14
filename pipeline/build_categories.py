@@ -282,7 +282,7 @@ CATEGORIES = [
         "slug": "intel-and-doe-uap-files",
         "title": "Intelligence Community, DOE & Government UAP Files: ODNI, Energy Department, and Federal Records",
         "h1": "Intelligence Community, DOE & Government UAP Records",
-        "match": lambda f: f.get("agency") in ("ODNI", "DOE", "ICA", "USG", "EOP", "LLE"),
+        "match": lambda f: f.get("agency") in ("ODNI", "DOE", "ICA", "USG", "EOP", "LLE", "FAA", "NARA"),
         "intro": (
             "@@NWORD@@ UAP files from intelligence-community, Department of Energy, federal-government, "
             "Executive Office of the President, and local law enforcement sources have "
@@ -302,13 +302,16 @@ CATEGORIES = [
             "of the President record in the disclosure (Release 05); and eight <strong>local law "
             "enforcement</strong> records from Colorado - four cellphone videos that local law enforcement "
             "submitted to the All-domain Anomaly Resolution Office, and a transcript of each recording's "
-            "audio, which AARO removed from the released videos (Release 06). "
+            "audio, which AARO removed from the released videos (Release 06). Release 09 added the first "
+            "<strong>Federal Aviation Administration</strong> records, twelve SkyWatch incident reports "
+            "dated 2015 to 2024, and two <strong>National Archives</strong> records from the George "
+            "W. Bush Presidential Library (2004 and 2006). "
             "All files are public domain U.S. Government works under "
             "17 U.S.C. § 105."
         ),
         "meta_desc": (
             "@@NWORD@@ ODNI, Department of Energy, Executive Office of the President, local law enforcement, "
-            "and U.S. Government UAP files from the Trump 2026 PURSUE "
+            "FAA, National Archives, and U.S. Government UAP files from the Trump 2026 PURSUE "
             "releases. ODNI-UAP-D001 USPER helicopter narrative, five DOE nuclear-complex files (PANTEX, "
             "Los Alamos, Pajarito), an IC analysis of the 2022 Colorado Springs incident, and "
             "Congressional/White House UFO correspondence, and Colorado police UFO videos. (CIA files are in their own section.)"

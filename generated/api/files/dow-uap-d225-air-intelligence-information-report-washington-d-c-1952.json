@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d225-air-intelligence-information-report-washington-d-c-1952",
+  "title": "DOW-UAP-D225, Air Intelligence Information Report, Washington, D.C., 1952",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "7/26/1952",
+  "date_released": "2026-12-11",
+  "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D225-Air_Intelligence_Information_Report_Washington_DC-1952.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d225-air-intelligence-information-report-washington-d-c-1952.pdf",
+  "size_bytes": 2204220,
+  "sha256": "deaadd136ab547b9978494af6added51fe2e55671111e0de7a078cd286bd518b",
+  "redacted": false,
+  "summary": "This Air Intelligence Information Report (AIIR) records reports of unidentified objects in the Washington, D.C., area during the evening of July 26, 1952, between approximately 20:00 and 23:00 local time, with most observations recorded as radar returns at the Washington Air Route Traffic Control Center and Andrews Air Force Base (Andrews AFB) Approach Control. Two individuals reported visual observations.\nOne visual report came from an individual aboard a boat on the Rhode River, Maryland, who reported seeing a large, “fuzzy yellow-to-yellow-green” light move across the southwestern horizon between approximately 2130 and 2200. The report also records radar observations and identifies aircraft known to have operated in the area.\nThis document is an AIIR, a standardized U.S. Air Force reporting form used to record raw information of potential intelligence value for later analysis. The form served as a primary vehicle for U.S. Air Force field intelligence collection throughout the early Cold War, until defense-wide reporting standards were established in the early 1960s.\nAll descriptive and estimative language contained in this report reflects the reporter’s subjective interpretation at the time of the event. Such characterizations should not be interpreted as a conclusive indication of the presence or absence of any intrinsic object features or performance characteristics.",
+  "score": {
+    "value": 56,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d225-air-intelligence-information-report-washington-d-c-1952.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d225-air-intelligence-information-report-washington-d-c-1952.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Washington, D.C."
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/121126/release-09/thumbnails/DOW-UAP-D225-Air_Intelligence_Information_Report_Washington_DC-1952.jpg",
+  "csv_raw_title": "DOW-UAP-D225, Air Intelligence Information Report, Washington, D.C., 1952",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d225-air-intelligence-information-report-washington-d-c-1952.pdf",
+  "audience": {
+    "tldr": "Department of Defense record from a military encounter report documenting a UAP encounter (7/26/1952) over Washington, D.C..",
+    "what_we_know": [
+      "Document originates from DoD.",
+      "Encounter dated 7/26/1952.",
+      "Reported location: Washington, D.C.."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 56/100. Top drivers: witness credibility (military_personnel), corroboration (single_witness_instrument).",
+    "keywords": [
+      "andrews",
+      "targets",
+      "report",
+      "july",
+      "objects",
+      "radar",
+      "pilot",
+      "page"
+    ]
+  }
+}

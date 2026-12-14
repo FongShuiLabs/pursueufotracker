@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d165-unresolved-radar-detection-north-america-2023",
+  "title": "DOW-UAP-D165, Unresolved Radar Detection, North America, 2023",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "2023",
+  "date_released": "2026-11-20",
+  "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D165-Unresolved_Radar_Detection_North_America-2023.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d165-unresolved-radar-detection-north-america-2023.pdf",
+  "size_bytes": 158839,
+  "sha256": "3ed1d55124c1bd0063ebd62c47ed29719636402247bcd97a4c066201239ee012",
+  "redacted": false,
+  "summary": "This slide summarizes the All-domain Anomaly Resolution Office’s (AARO) preliminary analysis of an unresolved radar event in the western United States. In 2023, a civil air-surveillance radar system recorded eight detections over 84 seconds at an estimated altitude of 55,000–70,000 feet. If the detections were associated with a single continuous track, their cumulative point-to-point displacement would be approximately 38.5 miles, yielding a minimum mean horizontal ground-speed estimate of 1,650 mph. Successive detection segments also showed an apparent 39-degree change in bearing after approximately 48 seconds, although the available data are not sufficient to enable a comprehensive kinematic characterization. Available data do not independently establish that all detections originated from the same object or represented a continuous track. The nature and origin of the detections remain unresolved due to data insufficiency.",
+  "score": {
+    "value": 56,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d165-unresolved-radar-detection-north-america-2023.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d165-unresolved-radar-detection-north-america-2023.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Western United States"
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/thumbs-112026-release-08/DOW-UAP-D165-Unresolved_Radar_Detection_North_America-2023.jpg",
+  "csv_raw_title": "DOW-UAP-D165, Unresolved Radar Detection, North America, 2023",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d165-unresolved-radar-detection-north-america-2023.pdf",
+  "audience": {
+    "tldr": "Department of Defense record from a military encounter report documenting a UAP encounter (2023) over Western United States.",
+    "what_we_know": [
+      "Document originates from DoD.",
+      "Encounter dated 2023.",
+      "Reported location: Western United States."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 56/100. Top drivers: witness credibility (military_personnel), corroboration (single_witness_instrument).",
+    "keywords": [
+      "detections",
+      "radar",
+      "reported",
+      "point",
+      "apparent",
+      "eight",
+      "seconds",
+      "approximately"
+    ]
+  }
+}

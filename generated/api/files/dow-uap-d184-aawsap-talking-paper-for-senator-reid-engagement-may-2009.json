@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d184-aawsap-talking-paper-for-senator-reid-engagement-may-2009",
+  "title": "DOW-UAP-D184, AAWSAP Talking Paper for Senator Reid Engagement, May 2009",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "5/4/2009",
+  "date_released": "2026-11-20",
+  "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D184-AAWSAP_Talking_Paper_for_Senator_Reid_Engagement_May-2009.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d184-aawsap-talking-paper-for-senator-reid-engagement-may-2009.pdf",
+  "size_bytes": 97625,
+  "sha256": "00d35350e4f29b915f8279b0c4fcbef7a29147df67a52b8a4fc37a16fd53787f",
+  "redacted": false,
+  "summary": "This document is an administrative or programmatic record related to the Advanced Aerospace Weapon System Applications Program (AAWSAP), a Defense Intelligence Agency (DIA)-administered program active from 2008 to 2012. AAWSAP’s official scope of work identified 12 technical research areas relating to potential aerospace threats over a time horizon of more than 40 years. As an administrative record, the file documents how AAWSAP was scoped, organized, tasked, funded, or described at a particular point in time.\nThis document is preparatory material for a scheduled senior-leadership meeting involving Senator Harry Reid (D-NV) in May 2009, intended to equip the Director of the DIA with concise status points on the AAWSAP contract should Reid raise the topic. The document states that Senators Daniel Inouye (D-HI) and Harry Reid sponsored the July 2008 supplemental-appropriations language directing DIA to investigate foreign advanced aerospace threats over a 40-year horizon, and it presents Reid’s interest in unconventional aerospace technologies as part of the background for the engagement. It further notes that the request for proposals had sought work across 12 advanced technical areas, that Bigelow Aerospace Advanced Space Studies remained the sole bidder and contract awardee, and that Program Management Plans for all 12 areas had been approved. The talking points also state that approximately two research reports per technical area were expected by the end of July 2009 and that planning had begun for a prospective Fiscal Year 2010 university grant program in advanced aerospace research.",
+  "score": {
+    "value": 56,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d184-aawsap-talking-paper-for-senator-reid-engagement-may-2009.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d184-aawsap-talking-paper-for-senator-reid-engagement-may-2009.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Washington, D.C."
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/thumbs-112026-release-08/DOW-UAP-D184-AAWSAP_Talking_Paper_for_Senator_Reid_Engagement_May-2009.jpg",
+  "csv_raw_title": "DOW-UAP-D184, AAWSAP Talking Paper for Senator Reid Engagement, May 2009",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d184-aawsap-talking-paper-for-senator-reid-engagement-may-2009.pdf",
+  "audience": {
+    "tldr": "Administrative record from the Defense Intelligence Agency's AAWSAP program: AAWSAP Talking Paper for Senator Reid Engagement, May 2009.",
+    "what_we_know": [
+      "War.gov describes AAWSAP as a Defense Intelligence Agency-administered program active from 2008 to 2012.",
+      "Its official scope of work identified 12 technical research areas relating to potential aerospace threats over a time horizon of more than 40 years.",
+      "As an administrative record, the file documents how AAWSAP was scoped, organized, tasked, funded, or described at a particular point in time."
+    ],
+    "what_we_dont": [
+      "This is a contract or programmatic record, not a report of a UAP encounter: it describes no sighting.",
+      "It shows how the program was structured, not what its research found; the technical papers (DIRDs) are separate records in the same release.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "Not applicable: this is a reference document, not an encounter report.",
+    "score_sentence": "Anomalousness Index 56/100 - the rubric default for a document that reports no encounter, not a finding about any event.",
+    "keywords": [
+      "aerospace",
+      "advanced",
+      "senator",
+      "reid",
+      "contract",
+      "technical",
+      "baass",
+      "unclassified"
+    ]
+  }
+}

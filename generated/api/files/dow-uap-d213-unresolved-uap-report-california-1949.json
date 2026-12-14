@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d213-unresolved-uap-report-california-1949",
+  "title": "DOW-UAP-D213, Unresolved UAP Report, California, 1949",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "6/17/1949",
+  "date_released": "2026-11-20",
+  "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D213-Unresolved_UAP_Report_California-1949.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d213-unresolved-uap-report-california-1949.pdf",
+  "size_bytes": 2800761,
+  "sha256": "c01f37b81070119cf91077888eff34b5f7c85ea717694422edb90a2306f8f76f",
+  "redacted": false,
+  "summary": "This file contains U.S. Air Force investigative records and related correspondence concerning two separate reported observations of unidentified flying objects in Southern California on June 17, 1949. The materials include an Office of Special Investigations report regarding an observation from La Jolla and a later Air Materiel Command inquiry into a report from Glendale.\nIn the La Jolla report, an observer described seeing one large, bright, round object at approximately 11:10 a.m. local time. The individual estimated that the object was about four miles away and 4,000 feet above the ground, compared its apparent size to a Douglas DC-4 aircraft, and described it as resembling a “chromium plated pie tin.” The report states that the object moved rapidly away, made a wide turn, and remained visible for approximately 30 seconds.\nA separate report documents an observation from a moving automobile near Grand Central Airport in Glendale at approximately 3:30 p.m. local time. The reporting individual described two bright metallic, oval objects that reflected sunlight, approached from the northeast, traveled slowly across the valley, then tilted and departed rapidly toward the northwest. The objects remained in view for approximately one and a half minutes.\nThe Project 10073 Record Card associated with the Glendale observation assessed the reported objects as aircraft, stating that the available information did not indicate that they could not have been aircraft. The file does not document a comparable final evaluation of the La Jolla report.",
+  "score": {
+    "value": 56,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d213-unresolved-uap-report-california-1949.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d213-unresolved-uap-report-california-1949.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "California"
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/thumbs-112026-release-08/DOW-UAP-D213-Unresolved_UAP_Report_California-1949.jpg",
+  "csv_raw_title": "DOW-UAP-D213, Unresolved UAP Report, California, 1949",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d213-unresolved-uap-report-california-1949.pdf",
+  "audience": {
+    "tldr": "Department of Defense record from a military encounter report documenting a UAP encounter (6/17/1949) over California.",
+    "what_we_know": [
+      "Document originates from DoD.",
+      "Encounter dated 6/17/1949.",
+      "Reported location: California."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 56/100. Top drivers: witness credibility (military_personnel), corroboration (single_witness_instrument).",
+    "keywords": [
+      "object",
+      "page",
+      "observer",
+      "date",
+      "selby",
+      "time",
+      "distance",
+      "office"
+    ]
+  }
+}

@@ -27,6 +27,7 @@ def is_reference_record(f: dict) -> bool:
 AGENCY_DISPLAY = {
     "STATE": "State Department", "DOE": "Department of Energy", "ICA": "Intelligence Community",
     "USG": "U.S. Government", "EOP": "Executive Office of the President", "LLE": "Local Law Enforcement",
+    "NARA": "National Archives",
 }
 
 

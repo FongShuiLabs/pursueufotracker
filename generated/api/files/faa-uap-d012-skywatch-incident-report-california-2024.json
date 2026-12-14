@@ -1,0 +1,104 @@
+{
+  "id": "faa-uap-d012-skywatch-incident-report-california-2024",
+  "title": "FAA-UAP-D012, SkyWatch Incident Report, California, 2024",
+  "category": "intel",
+  "agency": "FAA",
+  "type": "pdf",
+  "date_event": "9/17/2024",
+  "date_released": "2026-12-11",
+  "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D012-SkyWatch_Incident_Report_California-2024.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/faa-uap-d012-skywatch-incident-report-california-2024.pdf",
+  "size_bytes": 106000,
+  "sha256": "60e640a9d1bf40d8b9f4eaccbb22a1b3a8b16bda278f52b7bc4047b612931faa",
+  "redacted": false,
+  "summary": "This file documents an aircraft’s report of a UAP approximately 20 nautical miles southeast of the Avenal navigational aid in California on September 17, 2024. The aircrew reported that the phenomenon passed approximately 10 feet beneath the aircraft’s right wing while the aircraft operated at 20,000 feet. The aircrew described it as football-sized, dark gray, and cylindrical and reported that it traveled east. Air traffic control did not detect the reported phenomenon on its radar system. \nThis file contains a Federal Aviation Administration (FAA) SkyWatch Incident Report documenting unidentified anomalous phenomena (UAP) reported to FAA operations personnel. SkyWatch reports record incident details, information received from aviation facilities or aircraft, and notifications to other government organizations. \nAll descriptive and estimative language contained in this report reflects the reporter’s subjective interpretation at the time of the event. Such characterizations should not be interpreted as a conclusive indication of the presence or absence of any intrinsic object features or performance characteristics.",
+  "score": {
+    "value": 50,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "civilian_credentialed",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "civilian_credentialed",
+        "value": 50,
+        "weight": 0.2,
+        "contribution": 10.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/faa-uap-d012-skywatch-incident-report-california-2024.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/faa-uap-d012-skywatch-incident-report-california-2024.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "California"
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/121126/release-09/thumbnails/FAA-UAP-D012-SkyWatch_Incident_Report_California-2024.jpg",
+  "csv_raw_title": "FAA-UAP-D012, SkyWatch Incident Report, California, 2024",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/faa-uap-d012-skywatch-incident-report-california-2024.pdf",
+  "audience": {
+    "tldr": "FAA incident report documenting a UAP encounter (9/17/2024) over California.",
+    "what_we_know": [
+      "Document originates from FAA.",
+      "Encounter dated 9/17/2024.",
+      "Reported location: California."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 50/100. Top drivers: corroboration (single_witness_instrument), witness credibility (civilian_credentialed).",
+    "keywords": [
+      "phenomenon",
+      "page",
+      "skywatch",
+      "incident",
+      "report",
+      "unidentified",
+      "aerial",
+      "date"
+    ]
+  }
+}

@@ -39,6 +39,7 @@ _AGENCY_PROSE = {
     "ICA": "the Intelligence Community", "USG": "the federal government",
     "EOP": "the Executive Office of the President",
     "LLE": "local law enforcement",
+    "FAA": "the FAA", "NARA": "the National Archives",
 }
 
 _AGENCY_BARE = {
@@ -47,6 +48,7 @@ _AGENCY_BARE = {
     "ICA": "Intelligence Community", "USG": "federal government",
     "EOP": "Executive Office of the President",
     "LLE": "Local Law Enforcement",
+    "FAA": "FAA", "NARA": "National Archives",
 }
 
 
@@ -395,8 +397,8 @@ TOPIC_PAGES = [
      "slug": "/apollo-12-medical-debrief-coronal-discharges", "name": "Apollo 12's \"Coronal Discharges\"", "size": 1,
      "anchor": "the Apollo 12 crew's medical debriefing in which Conrad, Gordon, and Bean were questioned about reported light flashes and \"coronal discharges\" seen with their eyes closed"},
     {"match": lambda f: f.get("agency") == "CIA",
-     "slug": "/cia-ufo-files-explained", "name": "CIA UFO Files", "size": 23,
-     "anchor": "the 23-file CIA cluster, from the 1953 Robertson Panel to the U-2 history and Cold War sightings"},
+     "slug": "/cia-ufo-files-explained", "name": "CIA UFO Files", "size": 29,
+     "anchor": "the 29-file CIA cluster, from 1952 flying-saucer memoranda and the 1953 Robertson Panel to the U-2 history and Cold War sightings"},
     {"match": lambda f: f["id"].startswith("fbi-september-2023-sighting"),
      "slug": "/fbi-2023-uap-investigation", "name": "FBI 2023 UAP Investigation", "size": 4,
      "anchor": "the 4-document FBI investigation cluster from September 2023 - three FD-302 witness interviews and an FBI Lab composite sketch of a bronze metallic cigar-shaped object at a US test site"},
@@ -414,7 +416,7 @@ TOPIC_PAGES = [
      "anchor": "the 5 Department of Energy files tying the U.S. nuclear weapons complex to UAP (PANTEX, Los Alamos, the Pajarito Astronomers, and a 1949 Los Alamos conference record)"},
     {"match": lambda f: (f.get("score") or {}).get("value") == 66 and (f.get("date_released") or "").startswith("2026-05-08"),
      "slug": "/aaro-unresolved-uap", "name": "AARO Unresolved UAP", "size": 27,
-     "anchor": "the 27-file Release-01 AARO unresolved cluster tied at 66 (the score-66 band now spans 108 files across five releases)"},
+     "anchor": "the 27-file Release-01 AARO unresolved cluster tied at 66 (the score-66 band now spans 111 files across six releases)"},
 ]
 
 

@@ -1,0 +1,104 @@
+{
+  "id": "cia-uap-d026-summary-assessment-of-flying-saucers-1952",
+  "title": "CIA-UAP-D026, Summary Assessment of “Flying Saucers,” 1952",
+  "category": "intel",
+  "agency": "CIA",
+  "type": "pdf",
+  "date_event": "8/1/1952",
+  "date_released": "2026-11-20",
+  "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/CIA-UAP-D026-Summary_Assessment_of_Flying_Saucers-1952.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/cia-uap-d026-summary-assessment-of-flying-saucers-1952.pdf",
+  "size_bytes": 1077421,
+  "sha256": "595957b4d0be80043217d2e2e1836a799fde708da8ee569a22fc23779590fa8f",
+  "redacted": false,
+  "summary": "This 1 August 1952 memorandum from Edward Tauss, Acting Chief of the Weapons and Equipment Division in the Central Intelligence Agency’s (CIA) Office of Scientific Intelligence, provides an initial assessment of “flying saucers” and associated reports. The memorandum states that the Air Technical Intelligence Center had received between 1,000 and 2,000 reports, many of which it assessed as false, attributable to known U.S. equipment, or explainable as natural phenomena. It states that fewer than 100 reasonably credible reports remained unexplained and that the available information did not identify a consistent pattern in their reported characteristics or locations.\nThe memorandum recommends that CIA continue to monitor the issue in coordination with the Air Technical Intelligence Center while avoiding public disclosure of CIA interest. It also notes that Tauss had arranged a comprehensive briefing with the Air Technical Intelligence Center at Wright-Patterson Air Force Base for 8 August 1952 and would prepare a detailed analysis afterward.",
+  "score": {
+    "value": 58,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "federal_agent",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "federal_agent",
+        "value": 90,
+        "weight": 0.2,
+        "contribution": 18.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/cia-uap-d026-summary-assessment-of-flying-saucers-1952.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/cia-uap-d026-summary-assessment-of-flying-saucers-1952.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Washington, D.C."
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/thumbs-112026-release-08/CIA-UAP-D026-Summary_Assessment_of_Flying_Saucers-1952.jpg",
+  "csv_raw_title": "CIA-UAP-D026, Summary Assessment of “Flying Saucers,” 1952",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/cia-uap-d026-summary-assessment-of-flying-saucers-1952.pdf",
+  "audience": {
+    "tldr": "Federal record documenting a UAP encounter (8/1/1952) over Washington, D.C..",
+    "what_we_know": [
+      "Document originates from CIA.",
+      "Encounter dated 8/1/1952.",
+      "Reported location: Washington, D.C.."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 58/100. Top drivers: witness credibility (federal_agent), corroboration (single_witness_instrument).",
+    "keywords": [
+      "page",
+      "approved",
+      "release",
+      "categories",
+      "probable",
+      "reports",
+      "intelligence",
+      "subject"
+    ]
+  }
+}

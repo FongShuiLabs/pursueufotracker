@@ -18,6 +18,15 @@
     "url": "/files/dow-uap-d120-aawsap-dird-materials-for-advanced-aerospace-platforms-january-2010"
   },
   {
+    "id": "faa-uap-d002-skywatch-incident-report-atlantic-ocean-2016",
+    "title": "FAA-UAP-D002, SkyWatch Incident Report, Atlantic Ocean, 2016",
+    "date": "1/12/2016",
+    "category": "intel",
+    "agency": "FAA",
+    "score": 47,
+    "url": "/files/faa-uap-d002-skywatch-incident-report-atlantic-ocean-2016"
+  },
+  {
     "id": "dow-uap-d155-air-intelligence-information-report-saudi-arabia-1957",
     "title": "DOW-UAP-D155, Air Intelligence Information Report, Saudi Arabia, 1957",
     "date": "1/18/1957",
@@ -25,6 +34,24 @@
     "agency": "DoD",
     "score": 56,
     "url": "/files/dow-uap-d155-air-intelligence-information-report-saudi-arabia-1957"
+  },
+  {
+    "id": "dow-uap-d187-dia-talking-paper-for-senator-reid-engagement-january-2009",
+    "title": "DOW-UAP-D187, DIA Talking Paper for Senator Reid Engagement, January 2009",
+    "date": "1/2/2009",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d187-dia-talking-paper-for-senator-reid-engagement-january-2009"
+  },
+  {
+    "id": "faa-uap-d003-skywatch-incident-report-atlantic-ocean-2016",
+    "title": "FAA-UAP-D003, SkyWatch Incident Report, Atlantic Ocean, 2016",
+    "date": "1/21/2016",
+    "category": "intel",
+    "agency": "FAA",
+    "score": 47,
+    "url": "/files/faa-uap-d003-skywatch-incident-report-atlantic-ocean-2016"
   },
   {
     "id": "state-department-uap-cable-001-papua-new-guinea-january-28-1985",
@@ -61,6 +88,15 @@
     "agency": "DoD",
     "score": 53,
     "url": "/files/dow-uap-d121-aawsap-dird-pulsed-high-power-microwave-source-technology-january-2"
+  },
+  {
+    "id": "faa-uap-d011-skywatch-incident-report-florida-2024",
+    "title": "FAA-UAP-D011, SkyWatch Incident Report, Florida, 2024",
+    "date": "1/29/2024",
+    "category": "intel",
+    "agency": "FAA",
+    "score": 47,
+    "url": "/files/faa-uap-d011-skywatch-incident-report-florida-2024"
   },
   {
     "id": "dow-uap-d152-aawsap-dird-negative-mass-propulsion-january-2011",
@@ -117,6 +153,42 @@
     "url": "/files/fbi-uap-d014-correspondence-relating-to-ufo-sightings-1967-1974"
   },
   {
+    "id": "dow-uap-d190-air-intelligence-information-report-massachusetts-1957",
+    "title": "DOW-UAP-D190, Air Intelligence Information Report, Massachusetts, 1957",
+    "date": "10/12/1957",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d190-air-intelligence-information-report-massachusetts-1957"
+  },
+  {
+    "id": "cia-uap-d028-assessment-of-national-security-issues-relating-to-flying-saucers-1",
+    "title": "CIA-UAP-D028, Assessment of National Security Issues Relating to “Flying Saucers,” 1952",
+    "date": "10/13/1952",
+    "category": "intel",
+    "agency": "CIA",
+    "score": 58,
+    "url": "/files/cia-uap-d028-assessment-of-national-security-issues-relating-to-flying-saucers-1"
+  },
+  {
+    "id": "dow-uap-d189-air-intelligence-information-report-virginia-1957",
+    "title": "DOW-UAP-D189, Air Intelligence Information Report, Virginia, 1957",
+    "date": "10/13/1957",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d189-air-intelligence-information-report-virginia-1957"
+  },
+  {
+    "id": "dow-uap-d197-air-intelligence-information-report-michigan-1957",
+    "title": "DOW-UAP-D197, Air Intelligence Information Report, Michigan, 1957",
+    "date": "10/13/1957",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d197-air-intelligence-information-report-michigan-1957"
+  },
+  {
     "id": "341-110677-numerical-file-5-2500",
     "title": "341_110677_Numerical_File,_5-2500",
     "date": "10/14/1955",
@@ -135,6 +207,33 @@
     "url": "/files/dow-uap-d044-range-fouler-reporting-form-gulf-of-aden-october-2020"
   },
   {
+    "id": "dow-uap-d196-air-intelligence-information-report-washington-1957",
+    "title": "DOW-UAP-D196, Air Intelligence Information Report, Washington, 1957",
+    "date": "10/19/1957",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d196-air-intelligence-information-report-washington-1957"
+  },
+  {
+    "id": "cia-uap-d025-proposal-to-consider-psychological-warfare-implications-of-ufo-rela",
+    "title": "CIA-UAP-D025, Proposal to Consider Psychological Warfare Implications of UFO-Related Issues, 1952",
+    "date": "10/2/1952",
+    "category": "intel",
+    "agency": "CIA",
+    "score": 58,
+    "url": "/files/cia-uap-d025-proposal-to-consider-psychological-warfare-implications-of-ufo-rela"
+  },
+  {
+    "id": "dow-uap-d198-air-intelligence-information-report-japan-1957",
+    "title": "DOW-UAP-D198, Air Intelligence Information Report, Japan, 1957",
+    "date": "10/2/1957",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d198-air-intelligence-information-report-japan-1957"
+  },
+  {
     "id": "dow-uap-d032-mission-report-syria-october-2024",
     "title": "DOW-UAP-D032, Mission Report, Syria, October 2024",
     "date": "10/20/2024",
@@ -142,6 +241,15 @@
     "agency": "DoD",
     "score": 53,
     "url": "/files/dow-uap-d032-mission-report-syria-october-2024"
+  },
+  {
+    "id": "dow-uap-d199-air-intelligence-information-report-iran-1957",
+    "title": "DOW-UAP-D199, Air Intelligence Information Report, Iran, 1957",
+    "date": "10/23/1957",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d199-air-intelligence-information-report-iran-1957"
   },
   {
     "id": "dow-uap-d058-range-fouler-debrief-na-october-2020",
@@ -160,6 +268,24 @@
     "agency": "DoD",
     "score": 53,
     "url": "/files/dow-uap-d033-mission-report-greece-october-2023"
+  },
+  {
+    "id": "cia-uap-d029-official-diary-entry-on-flying-saucers-1952",
+    "title": "CIA-UAP-D029, Official Diary Entry on “Flying Saucers,” 1952",
+    "date": "10/28/1952",
+    "category": "intel",
+    "agency": "CIA",
+    "score": 58,
+    "url": "/files/cia-uap-d029-official-diary-entry-on-flying-saucers-1952"
+  },
+  {
+    "id": "dow-uap-d200-air-intelligence-information-report-peru-1957",
+    "title": "DOW-UAP-D200, Air Intelligence Information Report, Peru, 1957",
+    "date": "10/28/1957",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d200-air-intelligence-information-report-peru-1957"
   },
   {
     "id": "state-department-uap-cable-003-tbilisi-georgia-october-30-2001",
@@ -187,6 +313,15 @@
     "agency": "NASA",
     "score": 59,
     "url": "/files/nasa-uap-d012-mercury-atlas-8-audio-excerpt-october-3-1962"
+  },
+  {
+    "id": "dow-uap-d188-review-of-aawsap-contract-deliverables-october-2009",
+    "title": "DOW-UAP-D188, Review of AAWSAP Contract Deliverables October 2009",
+    "date": "10/30/2009",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d188-review-of-aawsap-contract-deliverables-october-2009"
   },
   {
     "id": "dow-uap-d023-mission-report-united-arab-emirates-october-2023",
@@ -288,6 +423,15 @@
     "url": "/files/dow-uap-d158-flying-object-report-canada-1953"
   },
   {
+    "id": "dow-uap-d193-air-intelligence-information-report-new-mexico-1957",
+    "title": "DOW-UAP-D193, Air Intelligence Information Report, New Mexico, 1957",
+    "date": "11/13/1957",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d193-air-intelligence-information-report-new-mexico-1957"
+  },
+  {
     "id": "eop-uap-d001-nasc-inquiry-into-bahia-brazil-incident-november-13-1963",
     "title": "EOP-UAP-D001, NASC Inquiry into Bahia, Brazil Incident, November 13, 1963",
     "date": "11/13/1963",
@@ -295,6 +439,15 @@
     "agency": "EOP",
     "score": 50,
     "url": "/files/eop-uap-d001-nasc-inquiry-into-bahia-brazil-incident-november-13-1963"
+  },
+  {
+    "id": "dow-uap-d185-review-of-aawsap-special-access-program-request-november-2009",
+    "title": "DOW-UAP-D185, Review of AAWSAP Special Access Program Request, November 2009",
+    "date": "11/13/2009",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d185-review-of-aawsap-special-access-program-request-november-2009"
   },
   {
     "id": "dos-uap-d001-diplomatic-cable-brazil-november-14-1963",
@@ -315,6 +468,15 @@
     "url": "/files/dow-uap-d178-unresolved-uap-report-catalina-island-1953"
   },
   {
+    "id": "dow-uap-d268-u-s-navy-aviation-hazard-report-atlantic-ocean-2013",
+    "title": "DOW-UAP-D268, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013",
+    "date": "11/18/2013",
+    "category": "military",
+    "agency": "DoD",
+    "score": 53,
+    "url": "/files/dow-uap-d268-u-s-navy-aviation-hazard-report-atlantic-ocean-2013"
+  },
+  {
     "id": "dow-uap-d055-mission-report-syria-november-2016",
     "title": "DOW-UAP-D055, Mission Report, Syria, November 2016",
     "date": "11/18/2016",
@@ -322,6 +484,15 @@
     "agency": "DoD",
     "score": 53,
     "url": "/files/dow-uap-d055-mission-report-syria-november-2016"
+  },
+  {
+    "id": "dow-uap-d191-air-intelligence-information-report-texas-1957",
+    "title": "DOW-UAP-D191, Air Intelligence Information Report, Texas, 1957",
+    "date": "11/2/1957",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d191-air-intelligence-information-report-texas-1957"
   },
   {
     "id": "dow-uap-d064-mission-report-iran-november-2020",
@@ -369,6 +540,51 @@
     "url": "/files/dow-uap-d175-baass-self-assessment-of-uap-analysis-capabilities-november-2010"
   },
   {
+    "id": "faa-uap-d001-skywatch-incident-report-atlantic-ocean-2015",
+    "title": "FAA-UAP-D001, SkyWatch Incident Report, Atlantic Ocean, 2015",
+    "date": "11/23/2015",
+    "category": "intel",
+    "agency": "FAA",
+    "score": 47,
+    "url": "/files/faa-uap-d001-skywatch-incident-report-atlantic-ocean-2015"
+  },
+  {
+    "id": "dow-uap-d212-unresolved-uap-report-california-1966",
+    "title": "DOW-UAP-D212, Unresolved UAP Report, California, 1966",
+    "date": "11/30/1966",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d212-unresolved-uap-report-california-1966"
+  },
+  {
+    "id": "dow-uap-d194-air-intelligence-information-report-new-mexico-1957",
+    "title": "DOW-UAP-D194, Air Intelligence Information Report, New Mexico, 1957",
+    "date": "11/4/1957",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d194-air-intelligence-information-report-new-mexico-1957"
+  },
+  {
+    "id": "dow-uap-d195-air-intelligence-information-report-new-mexico-1957",
+    "title": "DOW-UAP-D195, Air Intelligence Information Report, New Mexico, 1957",
+    "date": "11/4/1957",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d195-air-intelligence-information-report-new-mexico-1957"
+  },
+  {
+    "id": "dow-uap-d192-air-intelligence-information-report-nebraska-1957",
+    "title": "DOW-UAP-D192, Air Intelligence Information Report, Nebraska, 1957",
+    "date": "11/5/1957",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d192-air-intelligence-information-report-nebraska-1957"
+  },
+  {
     "id": "state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004",
     "title": "State Department UAP Cable 004, Ashgabat, Turkmenistan, November 5, 2004",
     "date": "11/5/2004",
@@ -376,6 +592,15 @@
     "agency": "STATE",
     "score": 50,
     "url": "/files/state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004"
+  },
+  {
+    "id": "dow-uap-d204-air-intelligence-information-report-virginia-1957",
+    "title": "DOW-UAP-D204, Air Intelligence Information Report, Virginia, 1957",
+    "date": "11/6/1957",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d204-air-intelligence-information-report-virginia-1957"
   },
   {
     "id": "65-hs1-101634279-100-de-26505",
@@ -394,6 +619,15 @@
     "agency": "DoD",
     "score": 56,
     "url": "/files/341-110448-records-relating-to-the-collection-and-dissemination-of-intelligence-"
+  },
+  {
+    "id": "dow-uap-d202-air-intelligence-information-report-peru-1957",
+    "title": "DOW-UAP-D202, Air Intelligence Information Report, Peru, 1957",
+    "date": "11/8/1957",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d202-air-intelligence-information-report-peru-1957"
   },
   {
     "id": "dow-uap-d074-mission-report-syria-november-2023",
@@ -421,6 +655,15 @@
     "agency": "DoD",
     "score": 56,
     "url": "/files/dow-uap-d164-flying-object-report-indiana-1953"
+  },
+  {
+    "id": "dow-uap-d210-unresolved-uap-report-california-1957",
+    "title": "DOW-UAP-D210, Unresolved UAP Report, California, 1957",
+    "date": "12/1/1957",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d210-unresolved-uap-report-california-1957"
   },
   {
     "id": "dow-uap-d018-mission-report-iraq-december-2022",
@@ -495,6 +738,15 @@
     "url": "/files/dow-uap-d160-air-intelligence-information-report-morocco-1953"
   },
   {
+    "id": "dow-uap-d206-unresolved-uap-report-california-1953",
+    "title": "DOW-UAP-D206, Unresolved UAP Report, California, 1953",
+    "date": "12/16/1953",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d206-unresolved-uap-report-california-1953"
+  },
+  {
     "id": "dow-uap-d163-air-intelligence-information-report-sweden-1953",
     "title": "DOW-UAP-D163, Air Intelligence Information Report, Sweden, 1953",
     "date": "12/17/1953",
@@ -502,6 +754,24 @@
     "agency": "DoD",
     "score": 56,
     "url": "/files/dow-uap-d163-air-intelligence-information-report-sweden-1953"
+  },
+  {
+    "id": "dow-uap-d205-air-intelligence-information-report-japan-1956",
+    "title": "DOW-UAP-D205, Air Intelligence Information Report, Japan, 1956",
+    "date": "12/17/1956",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d205-air-intelligence-information-report-japan-1956"
+  },
+  {
+    "id": "dow-uap-d269-u-s-navy-aviation-hazard-report-atlantic-ocean-2013",
+    "title": "DOW-UAP-D269, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013",
+    "date": "12/18/2013",
+    "category": "military",
+    "agency": "DoD",
+    "score": 53,
+    "url": "/files/dow-uap-d269-u-s-navy-aviation-hazard-report-atlantic-ocean-2013"
   },
   {
     "id": "dow-uap-d168-baass-project-management-plan-december-2008",
@@ -648,6 +918,15 @@
     "url": "/files/cia-uap-002-scientific-advisory-panel-on-unidentified-flying-objects-report-1952"
   },
   {
+    "id": "dow-uap-d260-project-blue-book-case-file-washington-d-c-1952",
+    "title": "DOW-UAP-D260, Project Blue Book Case File, Washington, D.C., 1952",
+    "date": "1952-1953",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d260-project-blue-book-case-file-washington-d-c-1952"
+  },
+  {
     "id": "dow-uap-d085-transmission-of-cia-scientific-advisory-panel-rept-1953",
     "title": "DOW-UAP-D085_Transmission-of-CIA-Scientific-Advisory-Panel-Rept_1953",
     "date": "1953",
@@ -727,6 +1006,15 @@
     "agency": "CIA",
     "score": 58,
     "url": "/files/cia-uap-009-unknown-flying-objects-observed-over-budapest"
+  },
+  {
+    "id": "dow-uap-d201-air-intelligence-information-report-iran-1957",
+    "title": "DOW-UAP-D201, Air Intelligence Information Report, Iran, 1957",
+    "date": "1957",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d201-air-intelligence-information-report-iran-1957"
   },
   {
     "id": "cia-uap-004-case-17708-closed-and-dr-leon-davidson",
@@ -963,6 +1251,24 @@
     "url": "/files/cia-uap-d022-unidentified-flying-object-reported-near-puerto-rico-1965"
   },
   {
+    "id": "dow-uap-d274-u-s-navy-aviation-hazard-report-atlantic-ocean-2019",
+    "title": "DOW-UAP-D274, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2019",
+    "date": "2/13/2019",
+    "category": "military",
+    "agency": "DoD",
+    "score": 53,
+    "url": "/files/dow-uap-d274-u-s-navy-aviation-hazard-report-atlantic-ocean-2019"
+  },
+  {
+    "id": "faa-uap-d008-skywatch-incident-report-vermont-2023",
+    "title": "FAA-UAP-D008, SkyWatch Incident Report, Vermont, 2023",
+    "date": "2/16/2023",
+    "category": "intel",
+    "agency": "FAA",
+    "score": 47,
+    "url": "/files/faa-uap-d008-skywatch-incident-report-vermont-2023"
+  },
+  {
     "id": "nasa-uap-d026-apollo-14-debriefing-1971",
     "title": "NASA-UAP-D026, Apollo 14 Debriefing, 1971",
     "date": "2/18/1971",
@@ -990,6 +1296,15 @@
     "url": "/files/dow-uap-d113-aawsap-contract-modification-p00002-february-2010"
   },
   {
+    "id": "faa-uap-d007-skywatch-incident-report-virginia-2023",
+    "title": "FAA-UAP-D007, SkyWatch Incident Report, Virginia, 2023",
+    "date": "2/2/2023",
+    "category": "intel",
+    "agency": "FAA",
+    "score": 47,
+    "url": "/files/faa-uap-d007-skywatch-incident-report-virginia-2023"
+  },
+  {
     "id": "dow-uap-d019-mission-report-syria-february-21-2023",
     "title": "DOW-UAP-D019, Mission Report, Syria, February 21, 2023",
     "date": "2/21/2023",
@@ -1006,6 +1321,15 @@
     "agency": "DoD",
     "score": 56,
     "url": "/files/dow-uap-d049-launch-summary-vandenberg-afb-2000"
+  },
+  {
+    "id": "faa-uap-d004-skywatch-incident-report-atlantic-ocean-2016",
+    "title": "FAA-UAP-D004, SkyWatch Incident Report, Atlantic Ocean, 2016",
+    "date": "2/3/2016",
+    "category": "intel",
+    "agency": "FAA",
+    "score": 47,
+    "url": "/files/faa-uap-d004-skywatch-incident-report-atlantic-ocean-2016"
   },
   {
     "id": "fbi-uap-d025-digital-rendering-airborne-triangle-2002",
@@ -1413,6 +1737,15 @@
     "url": "/files/dow-uap-pr116-unresolved-uap-report-atlantic-ocean-2020"
   },
   {
+    "id": "dow-uap-pr166-unresolved-uap-report-middle-east-2020",
+    "title": "DOW-UAP-PR166, Unresolved UAP Report, Middle East, 2020",
+    "date": "2020",
+    "category": "military",
+    "agency": "DoD",
+    "score": 66,
+    "url": "/files/dow-uap-pr166-unresolved-uap-report-middle-east-2020"
+  },
+  {
     "id": "dow-uap-pr051-syrian-uap-instant-acceleration",
     "title": "DOW-UAP-PR051, \"Syrian UAP instant acceleration\"",
     "date": "2021",
@@ -1611,6 +1944,15 @@
     "url": "/files/dow-uap-d077-aaro-unresolved-case-analysis-update-western-united-states-event"
   },
   {
+    "id": "dow-uap-d165-unresolved-radar-detection-north-america-2023",
+    "title": "DOW-UAP-D165, Unresolved Radar Detection, North America, 2023",
+    "date": "2023",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d165-unresolved-radar-detection-north-america-2023"
+  },
+  {
     "id": "dow-uap-pr024-unresolved-uap-report-middle-east-2023",
     "title": "DOW-UAP-PR024, Unresolved UAP Report, Middle East, 2023",
     "date": "2023",
@@ -1762,6 +2104,15 @@
     "agency": "DoD",
     "score": 66,
     "url": "/files/dow-uap-pr152-unresolved-uap-report-yellow-sea-2023"
+  },
+  {
+    "id": "dow-uap-pr169-unresolved-uap-report-middle-east-2023",
+    "title": "DOW-UAP-PR169, Unresolved UAP Report, Middle East, 2023",
+    "date": "2023",
+    "category": "military",
+    "agency": "DoD",
+    "score": 66,
+    "url": "/files/dow-uap-pr169-unresolved-uap-report-middle-east-2023"
   },
   {
     "id": "fbi-uap-d026-fd-302-dark-translucent-triangle-2023",
@@ -1933,6 +2284,24 @@
     "agency": "ODNI",
     "score": 66,
     "url": "/files/odni-uap-d001-usper-narrative-senior-usic-official"
+  },
+  {
+    "id": "dow-uap-d276-smoke-object-aaro-memorandum-for-record-2026",
+    "title": "DOW-UAP-D276, Smoke Object AARO Memorandum for Record, 2026",
+    "date": "2026",
+    "category": "military",
+    "agency": "DoD",
+    "score": 53,
+    "url": "/files/dow-uap-d276-smoke-object-aaro-memorandum-for-record-2026"
+  },
+  {
+    "id": "dow-uap-pr168-unresolved-uap-report-middle-east-2026",
+    "title": "DOW-UAP-PR168, Unresolved UAP Report, Middle East, 2026",
+    "date": "2026",
+    "category": "military",
+    "agency": "DoD",
+    "score": 66,
+    "url": "/files/dow-uap-pr168-unresolved-uap-report-middle-east-2026"
   },
   {
     "id": "fbi-uap-d009-fd-302-67-northeastern-orb-sighting-2026",
@@ -2727,6 +3096,15 @@
     "url": "/files/dow-uap-d128-aawsap-dird-anomalous-acute-and-subacute-field-effects-on-human-bio"
   },
   {
+    "id": "nara-uap-d002-george-w-bush-presidential-library-informal-correspondence-concern",
+    "title": "NARA-UAP-D002, George W. Bush Presidential Library, Informal Correspondence Concerning a Flying Disk Observation, 2004",
+    "date": "3/12/2004",
+    "category": "intel",
+    "agency": "NARA",
+    "score": 50,
+    "url": "/files/nara-uap-d002-george-w-bush-presidential-library-informal-correspondence-concern"
+  },
+  {
     "id": "dow-uap-d177-unresolved-uap-report-catalina-island-1955",
     "title": "DOW-UAP-D177, Unresolved UAP Report, Catalina Island, 1955",
     "date": "3/15/1955",
@@ -2734,6 +3112,15 @@
     "agency": "DoD",
     "score": 56,
     "url": "/files/dow-uap-d177-unresolved-uap-report-catalina-island-1955"
+  },
+  {
+    "id": "dow-uap-d209-unresolved-uap-report-california-1955",
+    "title": "DOW-UAP-D209, Unresolved UAP Report, California, 1955",
+    "date": "3/15/1955",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d209-unresolved-uap-report-california-1955"
   },
   {
     "id": "331-120752-numeric-files-1944-1945-37153-german-armament-equipment-documents",
@@ -2761,6 +3148,15 @@
     "agency": "DoD",
     "score": 53,
     "url": "/files/dow-uap-d123-aawsap-dird-positron-aerospace-propulsion-march-2010"
+  },
+  {
+    "id": "faa-uap-d010-skywatch-incident-report-california-2023",
+    "title": "FAA-UAP-D010, SkyWatch Incident Report, California, 2023",
+    "date": "3/20/2023",
+    "category": "intel",
+    "agency": "FAA",
+    "score": 47,
+    "url": "/files/faa-uap-d010-skywatch-incident-report-california-2023"
   },
   {
     "id": "doe-uap-d004-los-alamos-conference-on-aerial-phenomena-1949",
@@ -2824,6 +3220,24 @@
     "agency": "DoD",
     "score": 56,
     "url": "/files/dow-uap-pr160-presentation-by-captain-edward-j-ruppelt-1952"
+  },
+  {
+    "id": "dow-uap-d273-u-s-navy-aviation-hazard-report-atlantic-ocean-2014",
+    "title": "DOW-UAP-D273, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014",
+    "date": "3/26/2014",
+    "category": "military",
+    "agency": "DoD",
+    "score": 53,
+    "url": "/files/dow-uap-d273-u-s-navy-aviation-hazard-report-atlantic-ocean-2014"
+  },
+  {
+    "id": "nara-uap-d001-informal-correspondence-concerning-ufo-recovery-george-w-bush-pres",
+    "title": "NARA-UAP-D001, Informal Correspondence Concerning UFO Recovery, George W. Bush Presidential Library, 2006",
+    "date": "3/28/2006",
+    "category": "intel",
+    "agency": "NARA",
+    "score": 50,
+    "url": "/files/nara-uap-d001-informal-correspondence-concerning-ufo-recovery-george-w-bush-pres"
   },
   {
     "id": "dow-uap-d132-aawsap-dird-advanced-space-propulsion-based-on-vacuum-spacetime-met",
@@ -2898,6 +3312,24 @@
     "url": "/files/dow-uap-d124-aawsap-dird-space-access-where-we-ve-been-and-where-we-could-go-mar"
   },
   {
+    "id": "faa-uap-d009-skywatch-incident-report-arizona-2023",
+    "title": "FAA-UAP-D009, SkyWatch Incident Report, Arizona, 2023",
+    "date": "3/8/2023",
+    "category": "intel",
+    "agency": "FAA",
+    "score": 47,
+    "url": "/files/faa-uap-d009-skywatch-incident-report-arizona-2023"
+  },
+  {
+    "id": "faa-uap-d006-skywatch-incident-report-washington-2022",
+    "title": "FAA-UAP-D006, SkyWatch Incident Report, Washington, 2022",
+    "date": "3/9/2022",
+    "category": "intel",
+    "agency": "FAA",
+    "score": 47,
+    "url": "/files/faa-uap-d006-skywatch-incident-report-washington-2022"
+  },
+  {
     "id": "dow-uap-d170-baass-monthly-report-april-2009",
     "title": "DOW-UAP-D170, BAASS Monthly Report, April 2009",
     "date": "4/1/2009",
@@ -2950,6 +3382,33 @@
     "agency": "DoD",
     "score": 53,
     "url": "/files/dow-uap-d138-aawsap-dird-warp-drive-dark-energy-and-the-manipulation-of-extra-di"
+  },
+  {
+    "id": "dow-uap-d270-u-s-navy-aviation-hazard-report-atlantic-ocean-2014",
+    "title": "DOW-UAP-D270, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014",
+    "date": "4/23/2014",
+    "category": "military",
+    "agency": "DoD",
+    "score": 53,
+    "url": "/files/dow-uap-d270-u-s-navy-aviation-hazard-report-atlantic-ocean-2014"
+  },
+  {
+    "id": "dow-uap-d272-u-s-navy-aviation-hazard-report-atlantic-ocean-2014",
+    "title": "DOW-UAP-D272, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014",
+    "date": "4/24/2014",
+    "category": "military",
+    "agency": "DoD",
+    "score": 53,
+    "url": "/files/dow-uap-d272-u-s-navy-aviation-hazard-report-atlantic-ocean-2014"
+  },
+  {
+    "id": "dow-uap-d275-u-s-navy-aviation-hazard-report-atlantic-ocean-2014",
+    "title": "DOW-UAP-D275, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014",
+    "date": "4/27/2014",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d275-u-s-navy-aviation-hazard-report-atlantic-ocean-2014"
   },
   {
     "id": "dow-uap-d094-analysis-of-flying-object-incidents-in-the-united-states-1949",
@@ -3105,6 +3564,15 @@
     "url": "/files/dow-uap-d014-mission-report-iraq-may-2022"
   },
   {
+    "id": "dow-uap-d184-aawsap-talking-paper-for-senator-reid-engagement-may-2009",
+    "title": "DOW-UAP-D184, AAWSAP Talking Paper for Senator Reid Engagement, May 2009",
+    "date": "5/4/2009",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d184-aawsap-talking-paper-for-senator-reid-engagement-may-2009"
+  },
+  {
     "id": "dow-uap-d010-mission-report-middle-east-may-2022",
     "title": "DOW-UAP-D010, Mission Report, Middle East, May 2022",
     "date": "5/6/2022",
@@ -3123,6 +3591,33 @@
     "url": "/files/18-6369445-general-1948-vol-1"
   },
   {
+    "id": "dow-uap-d213-unresolved-uap-report-california-1949",
+    "title": "DOW-UAP-D213, Unresolved UAP Report, California, 1949",
+    "date": "6/17/1949",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d213-unresolved-uap-report-california-1949"
+  },
+  {
+    "id": "faa-uap-d005-skywatch-incident-report-atlantic-ocean-2020",
+    "title": "FAA-UAP-D005, SkyWatch Incident Report, Atlantic Ocean, 2020",
+    "date": "6/19/2020",
+    "category": "intel",
+    "agency": "FAA",
+    "score": 47,
+    "url": "/files/faa-uap-d005-skywatch-incident-report-atlantic-ocean-2020"
+  },
+  {
+    "id": "dow-uap-d183-correspondence-from-senator-harry-reid-june-2009",
+    "title": "DOW-UAP-D183-Correspondence from Senator Harry Reid, June 2009",
+    "date": "6/24/2009",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d183-correspondence-from-senator-harry-reid-june-2009"
+  },
+  {
     "id": "dow-uap-d179-air-intelligence-information-report-catalina-island-1952",
     "title": "DOW-UAP-D179, Air Intelligence Information Report, Catalina Island, 1952",
     "date": "6/25/1952",
@@ -3130,6 +3625,15 @@
     "agency": "DoD",
     "score": 56,
     "url": "/files/dow-uap-d179-air-intelligence-information-report-catalina-island-1952"
+  },
+  {
+    "id": "dow-uap-d271-u-s-navy-aviation-hazard-report-atlantic-ocean-2013",
+    "title": "DOW-UAP-D271, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013",
+    "date": "6/27/2013",
+    "category": "military",
+    "agency": "DoD",
+    "score": 53,
+    "url": "/files/dow-uap-d271-u-s-navy-aviation-hazard-report-atlantic-ocean-2013"
   },
   {
     "id": "dow-uap-d027-mission-report-united-arab-emirates-october-2023",
@@ -3159,6 +3663,69 @@
     "url": "/files/nasa-uap-d017-preliminary-gemini-4-crew-debriefing-part-ii-1965"
   },
   {
+    "id": "dow-uap-d265-project-blue-book-july-1952-file-folder-1-washington-d-c-1952",
+    "title": "DOW-UAP-D265, Project Blue Book July 1952 File, Folder 1, Washington, D.C., 1952",
+    "date": "7/1/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d265-project-blue-book-july-1952-file-folder-1-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-d266-project-blue-book-july-1952-file-folder-2-washington-d-c-1952",
+    "title": "DOW-UAP-D266, Project Blue Book July 1952 File, Folder 2, Washington, D.C., 1952",
+    "date": "7/1/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d266-project-blue-book-july-1952-file-folder-2-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-d277-flying-saucers-march-1948-to-july-1952",
+    "title": "DOW-UAP-D277- Flying_Saucers_March_1948_to_July_1952",
+    "date": "7/1/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d277-flying-saucers-march-1948-to-july-1952"
+  },
+  {
+    "id": "dow-uap-d219-air-intelligence-information-report-virginia-1952",
+    "title": "DOW-UAP-D219, Air Intelligence Information Report, Virginia, 1952",
+    "date": "7/10/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d219-air-intelligence-information-report-virginia-1952"
+  },
+  {
+    "id": "dow-uap-d217-air-intelligence-information-report-washington-d-c-1952",
+    "title": "DOW-UAP-D217, Air Intelligence Information Report, Washington, D.C., 1952",
+    "date": "7/12/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d217-air-intelligence-information-report-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-d223-air-intelligence-information-report-washington-d-c-1952",
+    "title": "DOW-UAP-D223, Air Intelligence Information Report, Washington, D.C., 1952",
+    "date": "7/13/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d223-air-intelligence-information-report-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-d233-excerpt-from-usaf-ufo-report-virginia-1952",
+    "title": "DOW-UAP-D233, Excerpt from USAF UFO Report, Virginia, 1952",
+    "date": "7/14/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d233-excerpt-from-usaf-ufo-report-virginia-1952"
+  },
+  {
     "id": "dow-uap-d075-mission-report-gulf-of-aden-july-2024",
     "title": "DOW-UAP-D075, Mission Report, Gulf of Aden, July 2024",
     "date": "7/14/2024",
@@ -3177,6 +3744,15 @@
     "url": "/files/dow-uap-d065-mission-report-arabian-gulf-july-2020"
   },
   {
+    "id": "dow-uap-d234-flying-object-report-washington-d-c-1952",
+    "title": "DOW-UAP-D234, Flying Object Report, Washington, D.C., 1952",
+    "date": "7/18/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d234-flying-object-report-washington-d-c-1952"
+  },
+  {
     "id": "59-214434-sp-16-7-18-1963",
     "title": "59_214434_SP 16 [7.18.1963]",
     "date": "7/18/1963",
@@ -3193,6 +3769,15 @@
     "agency": "DoD",
     "score": 53,
     "url": "/files/dow-uap-d110-aawsap-statement-of-objectives-july-2008"
+  },
+  {
+    "id": "dow-uap-d236-flying-object-report-virginia-1952",
+    "title": "DOW-UAP-D236, Flying Object Report, Virginia, 1952",
+    "date": "7/19/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d236-flying-object-report-virginia-1952"
   },
   {
     "id": "dow-uap-d102-project-blue-book-file-on-tremonton-film-utah-1952",
@@ -3222,6 +3807,42 @@
     "url": "/files/dow-uap-pr159-historical-film-of-reported-ufos-utah-1952"
   },
   {
+    "id": "dow-uap-d215-air-intelligence-information-report-washington-d-c-1952",
+    "title": "DOW-UAP-D215, Air Intelligence Information Report, Washington, D.C., 1952",
+    "date": "7/20/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d215-air-intelligence-information-report-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-d216-air-intelligence-information-report-washington-d-c-1952",
+    "title": "DOW-UAP-D216, Air Intelligence Information Report, Washington, D.C., 1952",
+    "date": "7/20/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d216-air-intelligence-information-report-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-d235-flying-object-report-virginia-and-west-virginia-1952",
+    "title": "DOW-UAP-D235, Flying Object Report, Virginia and West Virginia, 1952",
+    "date": "7/20/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d235-flying-object-report-virginia-and-west-virginia-1952"
+  },
+  {
+    "id": "dow-uap-d218-air-intelligence-information-report-maryland-1952",
+    "title": "DOW-UAP-D218, Air Intelligence Information Report, Maryland, 1952",
+    "date": "7/21/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d218-air-intelligence-information-report-maryland-1952"
+  },
+  {
     "id": "nasa-uap-d014-mercury-redstone-4-july-21-1961",
     "title": "NASA-UAP-D014, Mercury-Redstone 4, July 21, 1961",
     "date": "7/21/1961",
@@ -3231,6 +3852,141 @@
     "url": "/files/nasa-uap-d014-mercury-redstone-4-july-21-1961"
   },
   {
+    "id": "dow-uap-d224-air-intelligence-information-report-virginia-1952",
+    "title": "DOW-UAP-D224, Air Intelligence Information Report, Virginia, 1952",
+    "date": "7/23/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d224-air-intelligence-information-report-virginia-1952"
+  },
+  {
+    "id": "dow-uap-d237-flying-object-report-washington-d-c-1952",
+    "title": "DOW-UAP-D237, Flying Object Report, Washington, D.C., 1952",
+    "date": "7/23/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d237-flying-object-report-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-d238-flash-cirvis-evaluation-1952",
+    "title": "DOW-UAP-D238, Flash CIRVIS Evaluation, 1952",
+    "date": "7/23/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d238-flash-cirvis-evaluation-1952"
+  },
+  {
+    "id": "dow-uap-d239-flying-object-report-washington-d-c-1952",
+    "title": "DOW-UAP-D239, Flying Object Report, Washington, D.C., 1952",
+    "date": "7/24/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d239-flying-object-report-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-d226-air-intelligence-information-report-virginia-1952",
+    "title": "DOW-UAP-D226, Air Intelligence Information Report, Virginia, 1952",
+    "date": "7/25/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d226-air-intelligence-information-report-virginia-1952"
+  },
+  {
+    "id": "dow-uap-d227-air-intelligence-information-report-virginia-1952",
+    "title": "DOW-UAP-D227, Air Intelligence Information Report, Virginia, 1952",
+    "date": "7/25/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d227-air-intelligence-information-report-virginia-1952"
+  },
+  {
+    "id": "dow-uap-d221-air-intelligence-information-report-virginia-1952",
+    "title": "DOW-UAP-D221, Air Intelligence Information Report, Virginia, 1952",
+    "date": "7/26/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d221-air-intelligence-information-report-virginia-1952"
+  },
+  {
+    "id": "dow-uap-d222-air-intelligence-information-report-virginia-1952",
+    "title": "DOW-UAP-D222, Air Intelligence Information Report, Virginia, 1952",
+    "date": "7/26/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d222-air-intelligence-information-report-virginia-1952"
+  },
+  {
+    "id": "dow-uap-d225-air-intelligence-information-report-washington-d-c-1952",
+    "title": "DOW-UAP-D225, Air Intelligence Information Report, Washington, D.C., 1952",
+    "date": "7/26/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d225-air-intelligence-information-report-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-d250-project-blue-book-case-file-virginia-1952",
+    "title": "DOW-UAP-D250, Project Blue Book Case File, Virginia, 1952",
+    "date": "7/26/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d250-project-blue-book-case-file-virginia-1952"
+  },
+  {
+    "id": "dow-uap-d240-flying-object-report-maryland-1952",
+    "title": "DOW-UAP-D240, Flying Object Report, Maryland, 1952",
+    "date": "7/27/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d240-flying-object-report-maryland-1952"
+  },
+  {
+    "id": "dow-uap-d241-flying-object-report-maryland-1952",
+    "title": "DOW-UAP-D241, Flying Object Report, Maryland, 1952",
+    "date": "7/27/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d241-flying-object-report-maryland-1952"
+  },
+  {
+    "id": "dow-uap-d243-flying-object-report-maryland-1952",
+    "title": "DOW-UAP-D243, Flying Object Report, Maryland, 1952",
+    "date": "7/27/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d243-flying-object-report-maryland-1952"
+  },
+  {
+    "id": "dow-uap-d248-project-blue-book-case-file-maryland-1952",
+    "title": "DOW-UAP-D248, Project Blue Book Case File, Maryland, 1952",
+    "date": "7/27/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d248-project-blue-book-case-file-maryland-1952"
+  },
+  {
+    "id": "dow-uap-d251-project-blue-book-case-file-virginia-1952",
+    "title": "DOW-UAP-D251, Project Blue Book Case File, Virginia, 1952",
+    "date": "7/27/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d251-project-blue-book-case-file-virginia-1952"
+  },
+  {
     "id": "59-64634-711-5612-7-2852",
     "title": "59_64634_711.5612[7-2852",
     "date": "7/28/1952",
@@ -3238,6 +3994,114 @@
     "agency": "STATE",
     "score": 50,
     "url": "/files/59-64634-711-5612-7-2852"
+  },
+  {
+    "id": "dow-uap-d220-air-intelligence-information-report-maryland-1952",
+    "title": "DOW-UAP-D220, Air Intelligence Information Report, Maryland, 1952",
+    "date": "7/28/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d220-air-intelligence-information-report-maryland-1952"
+  },
+  {
+    "id": "dow-uap-d242-flying-object-report-virginia-1952",
+    "title": "DOW-UAP-D242, Flying Object Report, Virginia, 1952",
+    "date": "7/28/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d242-flying-object-report-virginia-1952"
+  },
+  {
+    "id": "dow-uap-d247-project-blue-book-case-file-virginia-1952",
+    "title": "DOW-UAP-D247, Project Blue Book Case File, Virginia, 1952",
+    "date": "7/28/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d247-project-blue-book-case-file-virginia-1952"
+  },
+  {
+    "id": "dow-uap-d244-flying-object-report-virginia-1952",
+    "title": "DOW-UAP-D244, Flying Object Report, Virginia, 1952",
+    "date": "7/29/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d244-flying-object-report-virginia-1952"
+  },
+  {
+    "id": "dow-uap-d245-flying-object-report-maryland-1952",
+    "title": "DOW-UAP-D245, Flying Object Report, Maryland, 1952",
+    "date": "7/29/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d245-flying-object-report-maryland-1952"
+  },
+  {
+    "id": "dow-uap-d249-project-blue-book-case-file-maryland-1952",
+    "title": "DOW-UAP-D249, Project Blue Book Case File, Maryland, 1952",
+    "date": "7/29/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d249-project-blue-book-case-file-maryland-1952"
+  },
+  {
+    "id": "dow-uap-d267-general-samford-press-conference-transcript-washington-d-c-1952",
+    "title": "DOW-UAP-D267, General Samford Press Conference Transcript, Washington, D.C., 1952",
+    "date": "7/29/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d267-general-samford-press-conference-transcript-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-pr171-general-samford-press-conference-part-1-washington-d-c-1952",
+    "title": "DOW-UAP-PR171, General Samford Press Conference, Part 1, Washington, D.C., 1952",
+    "date": "7/29/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 68,
+    "url": "/files/dow-uap-pr171-general-samford-press-conference-part-1-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-pr172-general-samford-press-conference-part-2-washington-d-c-1952",
+    "title": "DOW-UAP-PR172, General Samford Press Conference, Part 2, Washington, D.C., 1952",
+    "date": "7/29/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 68,
+    "url": "/files/dow-uap-pr172-general-samford-press-conference-part-2-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-pr173-general-samford-press-conference-part-3-washington-d-c-1952",
+    "title": "DOW-UAP-PR173, General Samford Press Conference, Part 3, Washington, D.C., 1952",
+    "date": "7/29/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 68,
+    "url": "/files/dow-uap-pr173-general-samford-press-conference-part-3-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-d172-baass-ten-month-report-july-2009",
+    "title": "DOW-UAP-D172, BAASS Ten-Month Report, July 2009",
+    "date": "7/30/2009",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d172-baass-ten-month-report-july-2009"
+  },
+  {
+    "id": "dow-uap-d246-flying-object-report-washington-d-c-1952",
+    "title": "DOW-UAP-D246, Flying Object Report, Washington, D.C., 1952",
+    "date": "7/31/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d246-flying-object-report-washington-d-c-1952"
   },
   {
     "id": "dow-uap-d016-mission-report-syria-july-2022",
@@ -3258,6 +4122,42 @@
     "url": "/files/dow-uap-d171-baass-monthly-report-june-2009"
   },
   {
+    "id": "cia-uap-d026-summary-assessment-of-flying-saucers-1952",
+    "title": "CIA-UAP-D026, Summary Assessment of “Flying Saucers,” 1952",
+    "date": "8/1/1952",
+    "category": "intel",
+    "agency": "CIA",
+    "score": 58,
+    "url": "/files/cia-uap-d026-summary-assessment-of-flying-saucers-1952"
+  },
+  {
+    "id": "dow-uap-d214-u-s-air-force-flying-discs-file-1952",
+    "title": "DOW-UAP-D214, U.S. Air Force Flying Discs File, 1952",
+    "date": "8/1/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d214-u-s-air-force-flying-discs-file-1952"
+  },
+  {
+    "id": "dow-uap-d252-project-blue-book-case-file-washington-d-c-1952",
+    "title": "DOW-UAP-D252, Project Blue Book Case File, Washington, D.C., 1952",
+    "date": "8/1/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d252-project-blue-book-case-file-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-d257-project-blue-book-case-file-washington-d-c-1952",
+    "title": "DOW-UAP-D257, Project Blue Book Case File, Washington, D.C., 1952",
+    "date": "8/1/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d257-project-blue-book-case-file-washington-d-c-1952"
+  },
+  {
     "id": "dow-uap-d159-air-intelligence-information-report-germany-1953",
     "title": "DOW-UAP-D159, Air Intelligence Information Report, Germany, 1953",
     "date": "8/10/1953",
@@ -3265,6 +4165,87 @@
     "agency": "DoD",
     "score": 56,
     "url": "/files/dow-uap-d159-air-intelligence-information-report-germany-1953"
+  },
+  {
+    "id": "dow-uap-d228-air-intelligence-information-report-virginia-1952",
+    "title": "DOW-UAP-D228, Air Intelligence Information Report, Virginia, 1952",
+    "date": "8/11/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d228-air-intelligence-information-report-virginia-1952"
+  },
+  {
+    "id": "dow-uap-d261-project-blue-book-case-file-virginia-1952",
+    "title": "DOW-UAP-D261, Project Blue Book Case File, Virginia, 1952",
+    "date": "8/11/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d261-project-blue-book-case-file-virginia-1952"
+  },
+  {
+    "id": "dow-uap-d262-project-blue-book-case-file-virginia-1952",
+    "title": "DOW-UAP-D262, Project Blue Book Case File, Virginia, 1952",
+    "date": "8/11/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d262-project-blue-book-case-file-virginia-1952"
+  },
+  {
+    "id": "dow-uap-d264-project-blue-book-case-file-washington-d-c-1952",
+    "title": "DOW-UAP-D264, Project Blue Book Case File, Washington, D.C., 1952",
+    "date": "8/11/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d264-project-blue-book-case-file-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-d263-project-blue-book-case-file-virginia-1952",
+    "title": "DOW-UAP-D263, Project Blue Book Case File, Virginia, 1952",
+    "date": "8/13/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d263-project-blue-book-case-file-virginia-1952"
+  },
+  {
+    "id": "cia-uap-d027-office-of-scientific-intelligence-briefing-on-flying-saucers-1952",
+    "title": "CIA-UAP-D027, Office of Scientific Intelligence Briefing on “Flying Saucers,” 1952",
+    "date": "8/14/1952",
+    "category": "intel",
+    "agency": "CIA",
+    "score": 58,
+    "url": "/files/cia-uap-d027-office-of-scientific-intelligence-briefing-on-flying-saucers-1952"
+  },
+  {
+    "id": "dow-uap-d211-unresolved-uap-report-california-1956",
+    "title": "DOW-UAP-D211, Unresolved UAP Report, California, 1956",
+    "date": "8/21/1956",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d211-unresolved-uap-report-california-1956"
+  },
+  {
+    "id": "dow-uap-d207-unresolved-uap-report-california-1956",
+    "title": "DOW-UAP-D207, Unresolved UAP Report, California, 1956",
+    "date": "8/22/1956",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d207-unresolved-uap-report-california-1956"
+  },
+  {
+    "id": "dow-uap-d182-aawsap-statement-of-work-august-2008",
+    "title": "DOW-UAP-D182, AAWSAP Statement of Work, August 2008",
+    "date": "8/22/2008",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d182-aawsap-statement-of-work-august-2008"
   },
   {
     "id": "dow-uap-d056-range-fouler-debrief-arabian-sea-august-2020",
@@ -3310,6 +4291,96 @@
     "agency": "DoD",
     "score": 53,
     "url": "/files/dow-uap-d042-range-fouler-debrief-japan-2023"
+  },
+  {
+    "id": "dow-uap-d229-flying-object-report-virginia-1952",
+    "title": "DOW-UAP-D229, Flying Object Report, Virginia, 1952",
+    "date": "8/5/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d229-flying-object-report-virginia-1952"
+  },
+  {
+    "id": "dow-uap-d230-flying-object-report-washington-d-c-1952",
+    "title": "DOW-UAP-D230, Flying Object Report, Washington, D.C., 1952",
+    "date": "8/5/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d230-flying-object-report-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-d253-project-blue-book-case-file-virginia-1952",
+    "title": "DOW-UAP-D253, Project Blue Book Case File, Virginia, 1952",
+    "date": "8/5/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d253-project-blue-book-case-file-virginia-1952"
+  },
+  {
+    "id": "dow-uap-d254-project-blue-book-case-file-virginia-1952",
+    "title": "DOW-UAP-D254, Project Blue Book Case File, Virginia, 1952",
+    "date": "8/5/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d254-project-blue-book-case-file-virginia-1952"
+  },
+  {
+    "id": "dow-uap-d255-project-blue-book-case-file-washington-d-c-1952",
+    "title": "DOW-UAP-D255, Project Blue Book Case File, Washington, D.C., 1952",
+    "date": "8/5/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d255-project-blue-book-case-file-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-d256-project-blue-book-case-file-washington-d-c-1952",
+    "title": "DOW-UAP-D256, Project Blue Book Case File, Washington, D.C., 1952",
+    "date": "8/5/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d256-project-blue-book-case-file-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-d258-project-blue-book-case-file-washington-d-c-1952",
+    "title": "DOW-UAP-D258, Project Blue Book Case File, Washington, D.C., 1952",
+    "date": "8/6/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d258-project-blue-book-case-file-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-d231-flying-object-report-washington-d-c-1952",
+    "title": "DOW-UAP-D231, Flying Object Report, Washington, D.C., 1952",
+    "date": "8/7/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d231-flying-object-report-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-d259-project-blue-book-case-file-washington-d-c-1952",
+    "title": "DOW-UAP-D259, Project Blue Book Case File, Washington, D.C., 1952",
+    "date": "8/7/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d259-project-blue-book-case-file-washington-d-c-1952"
+  },
+  {
+    "id": "dow-uap-d208-unresolved-uap-report-california-1965",
+    "title": "DOW-UAP-D208, Unresolved UAP Report, California, 1965",
+    "date": "8/8/1965",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d208-unresolved-uap-report-california-1965"
   },
   {
     "id": "dow-uap-d060-mission-report-arabian-gulf-august-2020",
@@ -3375,6 +4446,15 @@
     "url": "/files/dow-uap-d048-department-of-the-air-force-report-1996"
   },
   {
+    "id": "dow-uap-d232-flying-object-report-washington-d-c-1952",
+    "title": "DOW-UAP-D232, Flying Object Report, Washington, D.C., 1952",
+    "date": "9/12/1952",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d232-flying-object-report-washington-d-c-1952"
+  },
+  {
     "id": "state-department-uap-cable-005-mexico-september-16-2003",
     "title": "State Department UAP Cable 005, Mexico, September 16, 2003",
     "date": "9/12/2003",
@@ -3391,6 +4471,15 @@
     "agency": "DoD",
     "score": 53,
     "url": "/files/dow-uap-d062-mission-report-strait-of-hormuz-september-2020"
+  },
+  {
+    "id": "faa-uap-d012-skywatch-incident-report-california-2024",
+    "title": "FAA-UAP-D012, SkyWatch Incident Report, California, 2024",
+    "date": "9/17/2024",
+    "category": "intel",
+    "agency": "FAA",
+    "score": 50,
+    "url": "/files/faa-uap-d012-skywatch-incident-report-california-2024"
   },
   {
     "id": "dow-uap-d112-aawsap-contract-modification-p00001-september-2009",
@@ -3436,6 +4525,15 @@
     "agency": "DoD",
     "score": 53,
     "url": "/files/dow-uap-d057-range-fouler-reporting-form-gulf-of-aden-september-2020"
+  },
+  {
+    "id": "dow-uap-d203-air-intelligence-information-report-california-1957",
+    "title": "DOW-UAP-D203, Air Intelligence Information Report, California, 1957",
+    "date": "9/5/1957",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d203-air-intelligence-information-report-california-1957"
   },
   {
     "id": "dow-uap-d101-intelligence-information-report-unresolved-uap-report-gulf-of-oman-",
@@ -3573,6 +4671,15 @@
     "url": "/files/cia-uap-011-the-sary-shagan-weapons-testing-range"
   },
   {
+    "id": "dow-uap-d186-dia-information-memorandum-on-aatip-aawsap-december-2010",
+    "title": "DOW-UAP-D186, DIA Information Memorandum on AATIP (AAWSAP), December 2010",
+    "date": "December, 2010",
+    "category": "military",
+    "agency": "DoD",
+    "score": 56,
+    "url": "/files/dow-uap-d186-dia-information-memorandum-on-aatip-aawsap-december-2010"
+  },
+  {
     "id": "fbi-uap-d008-fd-1057-07-northeastern-united-states-2024",
     "title": "FBI-UAP-D008, FD-1057-07, Northeastern United States, 2024",
     "date": "December, 2024",
@@ -3661,6 +4768,15 @@
     "agency": "FBI",
     "score": 55,
     "url": "/files/fbi-uap-d043-fd-302-unidentified-aerial-object-observation-report-2026"
+  },
+  {
+    "id": "cia-uap-d024-approval-in-principle-research-concerned-with-ufos-1952",
+    "title": "CIA-UAP-D024, Approval in Principle, Research Concerned with UFOs, 1952",
+    "date": "Late 1952",
+    "category": "intel",
+    "agency": "CIA",
+    "score": 58,
+    "url": "/files/cia-uap-d024-approval-in-principle-research-concerned-with-ufos-1952"
   },
   {
     "id": "fbi-photo-a001",

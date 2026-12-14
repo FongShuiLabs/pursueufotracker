@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d222-air-intelligence-information-report-virginia-1952",
+  "title": "DOW-UAP-D222, Air Intelligence Information Report, Virginia, 1952",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "7/26/1952",
+  "date_released": "2026-12-11",
+  "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D222-Air_Intelligence_Information_Report_Virginia-1952.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d222-air-intelligence-information-report-virginia-1952.pdf",
+  "size_bytes": 781337,
+  "sha256": "ef512270fb5b4141bbd34615d1ce7c7560871f9b25a81ed0444e2f5073db32b7",
+  "redacted": false,
+  "summary": "This Air Intelligence Information Report (AIIR) records two unidentified radar-target observations by personnel of the 1909-7 Aircraft Control and Warning Squadron (AC&W) Detachment at Langley Air Force Base (Langley AFB), Virginia, on July 26, 1952. The report states that the detachment’s personnel had substantial experience as observers and with radar equipment. \nAt approximately 1430, two personnel observed a radar target for approximately two minutes on an AN/MPN-1C radar set as it approached Langley AFB from the south. The report records that the target first appeared at approximately 15 miles south of the installation and disappeared from the scope at approximately eight miles south of it. Based on seven radar-scope sweeps, the reporting personnel calculated a speed of approximately 2,600 miles per hour and assessed the target as below 5,000 feet.\nAt approximately 1450, two of the same personnel and a contractor radar technician observed another unidentified target for about four minutes. They reported that the target moved eastward from Langley AFB, appeared to stop at approximately 12 miles from the installation for about two minutes, then resumed moving eastward until it disappeared from the radar scope at approximately 15 miles. The report states that personnel did not calculate the target’s speed but assessed it as greater than that of any then-known U.S. Air Force aircraft. A request for personnel at the Langley AFB control tower to scan the eastern sky with binoculars produced no visual observation.\nThis document is an AIIR, a standardized U.S. Air Force reporting form used to record raw information of potential intelligence value for later analysis. The form served as a primary vehicle for U.S. Air Force field intelligence collection throughout the early Cold War, until defense-wide reporting standards were established in the early 1960s.\nAll descriptive and estimative language contained in this report reflects the reporter’s subjective interpretation at the time of the event. Such characterizations should not be interpreted as a conclusive indication of the presence or absence of any intrinsic object features or performance characteristics.",
+  "score": {
+    "value": 56,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d222-air-intelligence-information-report-virginia-1952.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d222-air-intelligence-information-report-virginia-1952.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Virginia"
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/121126/release-09/thumbnails/DOW-UAP-D222-Air_Intelligence_Information_Report_Virginia-1952.jpg",
+  "csv_raw_title": "DOW-UAP-D222, Air Intelligence Information Report, Virginia, 1952",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d222-air-intelligence-information-report-virginia-1952.pdf",
+  "audience": {
+    "tldr": "Department of Defense record from a military encounter report documenting a UAP encounter (7/26/1952) over Virginia.",
+    "what_we_know": [
+      "Document originates from DoD.",
+      "Encounter dated 7/26/1952.",
+      "Reported location: Virginia."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 56/100. Top drivers: witness credibility (military_personnel), corroboration (single_witness_instrument).",
+    "keywords": [
+      "target",
+      "report",
+      "base",
+      "radar",
+      "unidentified",
+      "force",
+      "scope",
+      "miles"
+    ]
+  }
+}

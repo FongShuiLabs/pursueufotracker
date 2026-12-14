@@ -142,7 +142,8 @@ _WORD = ("zero", "one", "two", "three", "four", "five", "six", "seven", "eight",
          "ten", "eleven", "twelve")
 _AG_LABEL = {"DoD": "DoD", "FBI": "FBI", "NASA": "NASA", "CIA": "CIA", "STATE": "State Dept",
              "EOP": "Executive Office of the President", "LLE": "local law enforcement",
-             "DOE": "DOE", "ODNI": "ODNI", "ICA": "Intelligence Community", "USG": "U.S. Government"}
+             "DOE": "DOE", "ODNI": "ODNI", "ICA": "Intelligence Community", "USG": "U.S. Government",
+             "FAA": "FAA", "NARA": "National Archives"}
 RELEASES_START = ("<!-- releases:start (managed by pipeline/stamp_counts.py from data/drops.json "
                   "- do not hand-edit) -->")
 RELEASES_END = "<!-- releases:end -->"

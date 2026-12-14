@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d273-u-s-navy-aviation-hazard-report-atlantic-ocean-2014",
+  "title": "DOW-UAP-D273, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "3/26/2014",
+  "date_released": "2026-12-11",
+  "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D273-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d273-u-s-navy-aviation-hazard-report-atlantic-ocean-2014.pdf",
+  "size_bytes": 321356,
+  "sha256": "a23d5887aefe89e9e29b1e220234828dffc83eb2cf4ca6eae188d860fa0367c0",
+  "redacted": true,
+  "summary": "This file documents an F/A-18E pilot’s reported encounter with UAP in Warning Area 72 over the Atlantic Ocean on March 26, 2014. During an air-to-air training event, the pilot detected a radar track indicating an altitude of 19,000 feet and an airspeed of approximately Mach 0.1. As the pilot approached the track, he visually observed a small, silver-colored object that he described as approximately the size of a suitcase. The aircraft passed within approximately 1,000 feet of the object, but the pilot could not identify it or regain visual contact. The pilot of another military aircraft in the area did not detect the object on radar, and the controlling facility reported no corresponding radar return or transponder signal. The report classified the event as a moderate-risk near-midair hazard.\nThis file comes from a U.S. Navy aviation hazard report documenting an event or condition that posed a potential risk to naval aviation. These reports may include event details, aircraft and environmental data, risk assessments, contributing factors, command comments, and recommended actions to mitigate hazards and prevent midair collisions. \nAll descriptive and estimative language contained in this report reflects the reporter’s subjective interpretation at the time of the event. Such characterizations should not be interpreted as a conclusive indication of the presence or absence of any intrinsic object features or performance characteristics.",
+  "score": {
+    "value": 53,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "unresolved_no_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "unresolved_no_review",
+        "value": 60,
+        "weight": 0.1,
+        "contribution": 6.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d273-u-s-navy-aviation-hazard-report-atlantic-ocean-2014.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d273-u-s-navy-aviation-hazard-report-atlantic-ocean-2014.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Atlantic Ocean"
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/121126/release-09/thumbnails/DOW-UAP-D273-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.jpg",
+  "csv_raw_title": "DOW-UAP-D273, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d273-u-s-navy-aviation-hazard-report-atlantic-ocean-2014.pdf",
+  "audience": {
+    "tldr": "Department of Defense record from a military encounter report documenting a UAP encounter (3/26/2014) over Atlantic Ocean.",
+    "what_we_know": [
+      "Document originates from DoD.",
+      "Encounter dated 3/26/2014.",
+      "Reported location: Atlantic Ocean."
+    ],
+    "what_we_dont": [
+      "Redacted portions may contain identifying or technical detail.",
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 53/100. Top drivers: witness credibility (military_personnel), corroboration (single_witness_instrument).",
+    "keywords": [
+      "aircraft",
+      "hazard",
+      "agency",
+      "controlling",
+      "page",
+      "area",
+      "report",
+      "unknown"
+    ]
+  }
+}

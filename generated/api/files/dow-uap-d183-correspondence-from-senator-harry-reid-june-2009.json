@@ -1,0 +1,104 @@
+{
+  "id": "dow-uap-d183-correspondence-from-senator-harry-reid-june-2009",
+  "title": "DOW-UAP-D183-Correspondence from Senator Harry Reid, June 2009",
+  "category": "military",
+  "agency": "DoD",
+  "type": "pdf",
+  "date_event": "6/24/2009",
+  "date_released": "2026-11-20",
+  "source_url": "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D183-Correspondence_from_Senator_Harry_Reid_June_24-2009.pdf",
+  "pending_verification": false,
+  "local_path": "downloads/pdf/dow-uap-d183-correspondence-from-senator-harry-reid-june-2009.pdf",
+  "size_bytes": 330014,
+  "sha256": "f7dce86c6a5256b0d84a3e4444bd174f487a2cb7e690bb7ca710041179bda915",
+  "redacted": false,
+  "summary": "This document is an administrative or programmatic record related to the Advanced Aerospace Weapon System Applications Program (AAWSAP), a Defense Intelligence Agency (DIA)-administered program active from 2008 to 2012. AAWSAP’s official scope of work identified 12 technical research areas relating to potential aerospace threats over a time horizon of more than 40 years. As an administrative record, the file documents how AAWSAP was scoped, organized, tasked, funded, or described at a particular point in time.\nThis June 2009 letter from Senator Harry Reid (D-NV) to Deputy Secretary of Defense William Lynn III requests that portions of the Advanced Aerospace Threat Identification Program (AATIP) be placed under a restricted Special Access Program (SAP) with a tightly controlled access list. The letter states that the Senate had directed DIA to assess far-term foreign advanced aerospace threats, describes ongoing technical work aligning with AAWSAP’s program areas, and asserts that the program had already produced several highly sensitive unconventional findings. On that basis, Reid states that ordinary classified information handling practices, and even conventional SAP procedures, would be insufficient to safeguard some parts of the effort, particularly those involving collection methodology, engineering application, industry participation, and the identities of specialized personnel. The attached material proposes a preliminary SAP structure, including a bigoted-access list, a tentative program timeline through Fiscal Year 2013, and continued roles for both government and BAASS personnel.\nAARO Comment: In the administrative record surrounding this program, “Advanced Aerospace Threat Identification Program” (AATIP) appears in some documents as an alternate name for the same underlying AAWSAP effort, rather than as a wholly separate program. In this context, Senator Reid used the term in public correspondence in lieu of the AAWSAP program name.",
+  "score": {
+    "value": 56,
+    "components": {
+      "sensor_quality": "eyewitness_only",
+      "witness_credibility": "military_personnel",
+      "corroboration": "single_witness_instrument",
+      "kinematic_anomaly": "no_kinematic_data",
+      "mundane_explanation_available": "weak_mundane_candidate",
+      "official_disposition": "open_after_review"
+    },
+    "detail": {
+      "sensor_quality": {
+        "choice": "eyewitness_only",
+        "value": 30,
+        "weight": 0.25,
+        "contribution": 7.5
+      },
+      "witness_credibility": {
+        "choice": "military_personnel",
+        "value": 80,
+        "weight": 0.2,
+        "contribution": 16.0
+      },
+      "corroboration": {
+        "choice": "single_witness_instrument",
+        "value": 60,
+        "weight": 0.2,
+        "contribution": 12.0
+      },
+      "kinematic_anomaly": {
+        "choice": "no_kinematic_data",
+        "value": 30,
+        "weight": 0.15,
+        "contribution": 4.5
+      },
+      "mundane_explanation_available": {
+        "choice": "weak_mundane_candidate",
+        "value": 70,
+        "weight": 0.1,
+        "contribution": 7.0
+      },
+      "official_disposition": {
+        "choice": "open_after_review",
+        "value": 90,
+        "weight": 0.1,
+        "contribution": 9.0
+      }
+    },
+    "rubric_version": "1.0"
+  },
+  "extracted": {
+    "text_path": "extracted/pdf-text/dow-uap-d183-correspondence-from-senator-harry-reid-june-2009.txt",
+    "transcript_path": null,
+    "thumbnail_path": "extracted/thumbnails/dow-uap-d183-correspondence-from-senator-harry-reid-june-2009.jpg"
+  },
+  "geo": {
+    "lat": null,
+    "lng": null,
+    "place": "Washington, D.C."
+  },
+  "thumbnail_url": "https://www.war.gov/medialink/ufo/thumbs-112026-release-08/DOW-UAP-D183-Correspondence_from_Senator_Harry_Reid_June_24-2009.jpg",
+  "csv_raw_title": "DOW-UAP-D183-Correspondence from Senator Harry Reid, June 2009",
+  "mirror_url": "https://pub-c14c36c6732148afa338874dcc751be7.r2.dev/pdf/dow-uap-d183-correspondence-from-senator-harry-reid-june-2009.pdf",
+  "audience": {
+    "tldr": "Department of Defense record from a military encounter report documenting a UAP encounter (6/24/2009) over Washington, D.C..",
+    "what_we_know": [
+      "Document originates from DoD.",
+      "Encounter dated 6/24/2009.",
+      "Reported location: Washington, D.C.."
+    ],
+    "what_we_dont": [
+      "No kinematic data (speed, altitude, maneuver) is attached.",
+      "No official conclusion has been issued classifying the object as conventional.",
+      "Independent corroboration from non-government sources has not been confirmed."
+    ],
+    "mundane_candidate": "A conventional explanation is technically possible but has not been demonstrated.",
+    "score_sentence": "Anomalousness Index 56/100. Top drivers: witness credibility (military_personnel), corroboration (single_witness_instrument).",
+    "keywords": [
+      "program",
+      "will",
+      "person",
+      "advanced",
+      "aatip",
+      "aerospace",
+      "restricted",
+      "defense"
+    ]
+  }
+}

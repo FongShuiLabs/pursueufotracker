@@ -71,7 +71,7 @@ REDIRECT_CEILING = 100       # observed effective rule cutoff (see memory notes)
 # 2026-07-16 Drop 04 incident: "four files tied at 72" was really eight, "78 at 66"
 # was really 92). When check-counts fails on a band, update BOTH the prose in the
 # files below AND the number here, together.
-EXPECTED_SCORE_BANDS = {72: 8, 70: 7, 66: 108, 65: 9}  # 70/66 grew in Drop 05; 66 grew again in Drop 06 (+12)
+EXPECTED_SCORE_BANDS = {72: 8, 70: 7, 66: 111, 65: 9}  # 70/66 grew in Drop 05; 66 grew in Drop 06 (+12) and Drop 08 (+3)
 _SCORE_BAND_PROSE = (
     "pipeline/build_site.py (_score_tier_phrase + _explain_witness_astronaut), "
     "generated/faq.html, generated/top-10.html, generated/glossary.html, "
