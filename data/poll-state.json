@@ -1,19 +1,10 @@
 {
-  "last_polled_at": "2026-12-16T10:07:58Z",
-  "last_change_at": "2026-12-16T10:07:59Z",
-  "csv_sha256": "bae7455d6b5dff3ab84beb22607bc119db27cfb45a2746cec3c39e8a7662b247",
+  "last_polled_at": "2026-12-16T20:12:27Z",
+  "last_change_at": "2026-12-16T20:12:27Z",
+  "csv_sha256": "d003b03368b9c44d25fbe7c7c3014611b8156d06314656a77dd72e41dced3a52",
   "html_sha256": "a27473e9160833bd88d9f8c2e2dbe08ca305e15d908f16bbb20a51e0e45eaf8b",
-  "row_count": 521,
+  "row_count": 602,
   "history": [
-    {
-      "at": "2026-05-08T00:00:00Z",
-      "csv_sha256": "596cc1881aa97d2fa49a45edab14d60802616e73ce125d286120e00d967cafa2",
-      "html_sha256": "34de4876052b7639e09a06965bb975a34aa327f6e44c02f835b9c97e40bc1761",
-      "row_count": 161,
-      "delta": 161,
-      "trigger": "initial",
-      "note": "Drop 01 - 161 file entries"
-    },
     {
       "at": "2026-05-10T17:48:45Z",
       "html_sha256": "5340a552782f88c2ecc1afb3d33014a52fd2601a22a0ff0a6e2fe6d426e6db33",
@@ -163,6 +154,14 @@
       "csv_sha256": "bae7455d6b5dff3ab84beb22607bc119db27cfb45a2746cec3c39e8a7662b247",
       "row_count": 521,
       "delta": -81,
+      "trigger": "csv",
+      "source": "curl_cffi:chrome131:uap-data.csv"
+    },
+    {
+      "at": "2026-12-16T20:12:27Z",
+      "csv_sha256": "d003b03368b9c44d25fbe7c7c3014611b8156d06314656a77dd72e41dced3a52",
+      "row_count": 602,
+      "delta": 81,
       "trigger": "csv",
       "source": "curl_cffi:chrome131:uap-data.csv"
     }
